@@ -589,8 +589,8 @@ window.STORY_DATA = {
     {
      "t": "갈 길이 멀다. 행렬을 앞질러 걷는다",
      "check": "",
-     "s": "w1_camp",
-     "f": "w1_camp",
+     "s": "w1_wound",
+     "f": "w1_wound",
      "sd": {
       "distset": -1,
       "dist": -6
@@ -644,8 +644,8 @@ window.STORY_DATA = {
     {
      "t": "내 이름을 말해준다",
      "check": "",
-     "s": "w1_camp",
-     "f": "w1_camp",
+     "s": "w1_wound",
+     "f": "w1_wound",
      "sd": {
       "distset": -1,
       "dist": -5
@@ -667,8 +667,8 @@ window.STORY_DATA = {
     {
      "t": "\"지나가던 사람입니다.\" — 이름 없이 떠난다",
      "check": "",
-     "s": "w1_camp",
-     "f": "w1_camp",
+     "s": "w1_wound",
+     "f": "w1_wound",
      "sd": {
       "distset": -1,
       "dist": -5
@@ -699,8 +699,8 @@ window.STORY_DATA = {
     {
      "t": "진흙을 털고 함께 걷는다",
      "check": "",
-     "s": "w1_camp",
-     "f": "w1_camp",
+     "s": "w1_wound",
+     "f": "w1_wound",
      "sd": {
       "distset": -1,
       "dist": -5
@@ -731,8 +731,8 @@ window.STORY_DATA = {
     {
      "t": "담요 속에서 고개를 끄덕인다",
      "check": "",
-     "s": "w1_camp",
-     "f": "w1_camp",
+     "s": "w1_wound",
+     "f": "w1_wound",
      "sd": {
       "distset": -1,
       "dist": -5
@@ -928,8 +928,8 @@ window.STORY_DATA = {
     {
      "t": "창검병 — 방패벽의 맨 앞줄",
      "check": "",
-     "s": "w1_night",
-     "f": "w1_night",
+     "s": "w1_drill",
+     "f": "w1_drill",
      "sd": {
       "distset": -1,
       "str": 1,
@@ -953,8 +953,8 @@ window.STORY_DATA = {
     {
      "t": "전장 술사 보조 — 부적과 결계 나르기",
      "check": "",
-     "s": "w1_night",
-     "f": "w1_night",
+     "s": "w1_drill",
+     "f": "w1_drill",
      "sd": {
       "distset": -1,
       "mag": 1,
@@ -978,8 +978,8 @@ window.STORY_DATA = {
     {
      "t": "정찰조 — 잿날의 안개 속을 걷는 눈",
      "check": "",
-     "s": "w1_night",
-     "f": "w1_night",
+     "s": "w1_drill",
+     "f": "w1_drill",
      "sd": {
       "distset": -1,
       "agi": 1,
@@ -1003,8 +1003,8 @@ window.STORY_DATA = {
     {
      "t": "종군 서기 — 명령서와 전사자 명단을 쓰는 손",
      "check": "",
-     "s": "w1_night",
-     "f": "w1_night",
+     "s": "w1_drill",
+     "f": "w1_drill",
      "sd": {
       "distset": -1,
       "int": 2,
@@ -1192,8 +1192,8 @@ window.STORY_DATA = {
     {
      "t": "숨을 고르며 틈을 지킨다",
      "check": "",
-     "s": "w1_choice",
-     "f": "w1_choice",
+     "s": "w1_rally",
+     "f": "w1_rally",
      "sd": {
       "distset": -1
      },
@@ -1223,8 +1223,8 @@ window.STORY_DATA = {
     {
      "t": "어둠 속에서 다음 표적을 찾는다",
      "check": "",
-     "s": "w1_choice",
-     "f": "w1_choice",
+     "s": "w1_rally",
+     "f": "w1_rally",
      "sd": {
       "distset": -1
      },
@@ -1254,8 +1254,8 @@ window.STORY_DATA = {
     {
      "t": "이를 악물고 결계를 유지한다",
      "check": "",
-     "s": "w1_choice",
-     "f": "w1_choice",
+     "s": "w1_rally",
+     "f": "w1_rally",
      "sd": {
       "distset": -1
      },
@@ -1285,8 +1285,8 @@ window.STORY_DATA = {
     {
      "t": "피를 닦고 일어선다",
      "check": "",
-     "s": "w1_choice",
-     "f": "w1_choice",
+     "s": "w1_rally",
+     "f": "w1_rally",
      "sd": {
       "distset": -1
      },
@@ -1583,8 +1583,8 @@ window.STORY_DATA = {
     {
      "t": "참모를 따라 사령부 본영으로 들어선다",
      "check": "",
-     "s": "w2_portrait",
-     "f": "w2_portrait",
+     "s": "w2_firstday",
+     "f": "w2_firstday",
      "sd": {
       "distset": -1,
       "dist": -6
@@ -1638,8 +1638,8 @@ window.STORY_DATA = {
     {
      "t": "본영으로 들어선다",
      "check": "",
-     "s": "w2_portrait",
-     "f": "w2_portrait",
+     "s": "w2_firstday",
+     "f": "w2_firstday",
      "sd": {
       "distset": -1,
       "int": 1
@@ -2061,8 +2061,8 @@ window.STORY_DATA = {
     {
      "t": "미소로 잔을 받아 든다",
      "check": "",
-     "s": "w2_armory",
-     "f": "w2_armory",
+     "s": "w2_street",
+     "f": "w2_street",
      "sd": {
       "distset": -1,
       "gold": 8,
@@ -2094,8 +2094,8 @@ window.STORY_DATA = {
     {
      "t": "지도 앞으로 의자를 당겨 앉는다",
      "check": "",
-     "s": "w2_armory",
-     "f": "w2_armory",
+     "s": "w2_street",
+     "f": "w2_street",
      "sd": {
       "distset": -1,
       "str": 1,
@@ -2128,8 +2128,8 @@ window.STORY_DATA = {
     {
      "t": "국물을 두 손으로 받아 마신다",
      "check": "",
-     "s": "w2_armory",
-     "f": "w2_armory",
+     "s": "w2_street",
+     "f": "w2_street",
      "sd": {
       "distset": -1,
       "luck": 1,
@@ -2414,8 +2414,8 @@ window.STORY_DATA = {
     {
      "t": "연단을 내려온다",
      "check": "",
-     "s": "w2_night",
-     "f": "w2_night",
+     "s": "w2_rumor",
+     "f": "w2_rumor",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -2446,8 +2446,8 @@ window.STORY_DATA = {
     {
      "t": "연단을 내려온다",
      "check": "",
-     "s": "w2_night",
-     "f": "w2_night",
+     "s": "w2_rumor",
+     "f": "w2_rumor",
      "sd": {
       "distset": -1,
       "luck": 1,
@@ -2479,8 +2479,8 @@ window.STORY_DATA = {
     {
      "t": "경례에 목례로 답한다",
      "check": "",
-     "s": "w2_night",
-     "f": "w2_night",
+     "s": "w2_rumor",
+     "f": "w2_rumor",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -2511,8 +2511,8 @@ window.STORY_DATA = {
     {
      "t": "말없이 연단을 내려온다",
      "check": "",
-     "s": "w2_night",
-     "f": "w2_night",
+     "s": "w2_rumor",
+     "f": "w2_rumor",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -2748,8 +2748,8 @@ window.STORY_DATA = {
     {
      "t": "지휘 천막에서 야전 지휘관들과 작전을 다듬는다",
      "check": "",
-     "s": "w3_recon",
-     "f": "w3_recon",
+     "s": "w3_trench",
+     "f": "w3_trench",
      "sd": {
       "distset": -1,
       "int": 1,
@@ -2772,8 +2772,8 @@ window.STORY_DATA = {
     {
      "t": "시종이 된 소년병이 건넨 전선 지도를 함께 읽는다",
      "check": "",
-     "s": "w3_recon",
-     "f": "w3_recon",
+     "s": "w3_trench",
+     "f": "w3_trench",
      "sd": {
       "distset": -1,
       "int": 1,
@@ -2796,8 +2796,8 @@ window.STORY_DATA = {
     {
      "t": "말없이 병사들 사이를 걸으며 전선을 익힌다",
      "check": "",
-     "s": "w3_recon",
-     "f": "w3_recon",
+     "s": "w3_trench",
+     "f": "w3_trench",
      "sd": {
       "distset": -1,
       "agi": 1,
@@ -3447,8 +3447,8 @@ window.STORY_DATA = {
     {
      "t": "결전 전야의 야영지로 향한다",
      "check": "",
-     "s": "w4_eve",
-     "f": "w4_eve",
+     "s": "w4_march",
+     "f": "w4_march",
      "sd": {
       "distset": -1,
       "dist": -6
@@ -4234,6 +4234,664 @@ window.STORY_DATA = {
    ],
    "img": "w4_end_free.png",
    "imgprompt": "a lone figure walking away into morning fog leaving armor and banner behind on an empty road, open horizon, quiet freedom"
+  },
+  {
+   "id": "w1_wound",
+   "text": "길가 도랑에 탈영병 하나가 다리를 끌며 쓰러져 있었다. 헌병대에 잡히면 교수형, 두고 가면 안개 속에서 얼어 죽을 판이었다.\n \"…물, 물 좀.\" 그가 갈라진 목소리로 빌었다. 그의 눈은 이미 전쟁이 무엇인지 다 본 눈이었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "물과 빵을 나눠 준다",
+     "check": "",
+     "s": "w1_camp",
+     "f": "w1_camp",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "helped_deserter",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "전쟁이 어떤 곳인지 그에게 캐묻는다",
+     "check": "",
+     "s": "w1_camp",
+     "f": "w1_camp",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "탈영병이 일러준 전선의 소문",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "못 본 척 지나친다 — 나까지 엮일 순 없다",
+     "check": "",
+     "s": "w1_camp",
+     "f": "w1_camp",
+     "sd": {
+      "distset": -1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w1_wound.png",
+   "imgprompt": "a wounded deserter collapsed in a roadside ditch begging for water, grey muddy road, a traveler pausing over him, bleak overcast"
+  },
+  {
+   "id": "w1_drill",
+   "text": "배속 첫날은 훈련과 잡역으로 채워졌다. 상사의 고함, 흙먼지, 옆자리 신병들의 겁먹은 농담.\n 저녁 배식 줄에서, 당신은 이들이 노래 속 \"용맹한 병사\"가 아니라 그저 배고픈 사람들이라는 걸 알았다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "훈련에 이를 악물고 매달린다",
+     "check": "",
+     "s": "w1_night",
+     "f": "w1_night",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "maxhp": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "요령을 익혀 힘을 아낀다",
+     "check": "",
+     "s": "w1_night",
+     "f": "w1_night",
+     "sd": {
+      "distset": -1,
+      "agi": 1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "겁먹은 신병들을 다독인다",
+     "check": "",
+     "s": "w1_night",
+     "f": "w1_night",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "kind_to_recruits",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w1_drill.png",
+   "imgprompt": "recruits drilling in a muddy training yard under a shouting sergeant, dust and wooden weapons, weary determination"
+  },
+  {
+   "id": "w1_rally",
+   "text": "첫 파도를 밀어낸 뒤 잠깐의 소강이 왔다. 부상병의 신음과, 다음 돌격을 준비하는 카렐군의 북소리가 어둠 속에 섞였다.\n 겁에 질린 신병들이 당신 곁으로 모여들었다. 누군가 방향을 잡아 주기를 기다리는 눈빛으로.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "대열을 다시 세우고 지시를 내린다",
+     "check": "",
+     "s": "w1_choice",
+     "f": "w1_choice",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "rallied_line",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "직접 최전선에 서서 방패벽을 만든다",
+     "check": "",
+     "s": "w1_choice",
+     "f": "w1_choice",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "maxhp": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "부상병을 뒤로 빼는 것부터 챙긴다",
+     "check": "",
+     "s": "w1_choice",
+     "f": "w1_choice",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "tal": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w1_rally.png",
+   "imgprompt": "a brief lull in a night battle, frightened recruits gathering around one steady figure amid smoke and fallen palisade, enemy drums in the distance"
+  },
+  {
+   "id": "w2_firstday",
+   "text": "발크루아에서의 첫날은 낯선 손들에 이끌려 지나갔다. 목욕, 이발, 몸에 맞춘 새 옷. 거울 속의 당신은 점점 무용담 속 사람에 가까워졌다.\n 시종들이 분주했고, 아무도 당신의 진짜 이야기를 묻지 않았다. 그저 \"영웅님\"이 잘 준비되기만을 바랐다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "오랜만의 따뜻한 물과 대접을 즐긴다",
+     "check": "",
+     "s": "w2_portrait",
+     "f": "w2_portrait",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "거울 속 낯선 얼굴을 오래 들여다본다",
+     "check": "",
+     "s": "w2_portrait",
+     "f": "w2_portrait",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "uneasy_mirror",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "시종에게 이 도시의 진짜 사정을 묻는다",
+     "check": "",
+     "s": "w2_portrait",
+     "f": "w2_portrait",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "시종에게 들은 도시의 뒷이야기",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w2_firstday.png",
+   "imgprompt": "servants grooming and dressing a soldier into a hero in a lavish chamber, mirror reflecting a transformed figure, ornate fortress interior"
+  },
+  {
+   "id": "w2_street",
+   "text": "이튿날, 참모가 \"민심 시찰\"이라며 당신을 거리로 데리고 나갔다. 실은 당신을 보여 주기 위한 행차였다.\n 골목마다 당신의 초상화가 붙어 있었고, 아이들이 막대를 창처럼 들고 \"잿날의 영웅\" 놀이를 했다. 그 옆에서, 다리를 잃은 상이군인이 빈 그릇을 내밀고 있었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "아이들에게 다가가 함께 놀아 준다",
+     "check": "",
+     "s": "w2_armory",
+     "f": "w2_armory",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "played_with_kids",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "상이군인의 그릇에 금화를 덜어 넣는다",
+     "check": "",
+     "s": "w2_armory",
+     "f": "w2_armory",
+     "sd": {
+      "distset": -1,
+      "gold": -2,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "gave_to_veteran",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "행차를 서둘러 끝내자고 참모에게 말한다",
+     "check": "",
+     "s": "w2_armory",
+     "f": "w2_armory",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w2_street.png",
+   "imgprompt": "a hero paraded through medieval city streets lined with his own portraits, children playing war with sticks, a legless veteran begging nearby, bittersweet"
+  },
+  {
+   "id": "w2_rumor",
+   "text": "연설이 끝난 그날 밤, 병영에 이상한 소문이 돌았다. 동부 전선의 실상이 사령부 발표와 전혀 다르다는 것이다.\n 한 고참병이 당신을 구석으로 불렀다. \"영웅님. 저 위에서 하는 말, 절반만 믿으십쇼. 나머지 절반은… 우리 같은 놈들 피로 메꾸는 거니까.\"",
+   "ending": false,
+   "choices": [
+    {
+     "t": "고참병의 말을 새겨듣는다",
+     "check": "",
+     "s": "w2_night",
+     "f": "w2_night",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "heard_truth_rumor",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "\"그래도 이겨야 끝나지 않겠나\"라고 답한다",
+     "check": "",
+     "s": "w2_night",
+     "f": "w2_night",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "소문의 출처를 더 캐묻는다",
+     "check": "",
+     "s": "w2_night",
+     "f": "w2_night",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "전선의 실상을 적은 쪽지",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w2_rumor.png",
+   "imgprompt": "a grizzled veteran pulling a hero aside in a dim barracks corner at night, whispering a warning, other soldiers asleep, single lantern"
+  },
+  {
+   "id": "w3_trench",
+   "text": "전선의 하루는 진창과 기다림으로 흘렀다. 참호 벽에 기대 조는 병사들, 물이 찬 바닥, 언제 날아올지 모르는 포탄.\n 후방 도시의 깨끗한 침상이 아득했다. 여기서는 영웅도 진흙을 먹었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "병사들과 같은 진창에서 먹고 잔다",
+     "check": "",
+     "s": "w3_recon",
+     "f": "w3_recon",
+     "sd": {
+      "distset": -1,
+      "maxhp": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "shared_mud",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "참호를 돌며 방비의 허점을 점검한다",
+     "check": "",
+     "s": "w3_recon",
+     "f": "w3_recon",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "agi": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "젖은 화약과 무기를 손질해 둔다",
+     "check": "",
+     "s": "w3_recon",
+     "f": "w3_recon",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "잘 손질한 무기",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w3_trench.png",
+   "imgprompt": "grim trench life at the front, soldiers dozing against muddy walls in ankle-deep water, distant shellfire, cold and waiting"
+  },
+  {
+   "id": "w4_march",
+   "text": "대공세를 향한 행군은 사흘 밤낮으로 이어졌다. 끝없는 대열, 얼어붙은 길, 그리고 아무도 입 밖에 내지 않는 물음 — 이 중 몇이나 살아 돌아올까.\n 대열 어딘가에서 누군가 낮게 노래를 흥얼거렸다. 당신이 부르던, 혹은 부르게 된 그 노래를.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "대열의 맨 앞에서 걸으며 병사들을 이끈다",
+     "check": "",
+     "s": "w4_eve",
+     "f": "w4_eve",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "maxhp": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "지친 병사의 짐을 대신 져 준다",
+     "check": "",
+     "s": "w4_eve",
+     "f": "w4_eve",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "tal": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "carried_pack",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "홀로 뒤처져 다가올 새벽을 생각한다",
+     "check": "",
+     "s": "w4_eve",
+     "f": "w4_eve",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_march.png",
+   "imgprompt": "an endless army column marching across a frozen plain toward a great battle, breath fogging, grim silent soldiers, heavy grey dawn"
   }
  ]
 };
