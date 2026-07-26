@@ -1036,8 +1036,8 @@ window.STORY_DATA = {
     {
      "t": "집을 나온 진짜 이유를 짧게, 사실대로 말한다",
      "check": "",
-     "s": "w1_alarm",
-     "f": "w1_alarm",
+     "s": "w1_watch",
+     "f": "w1_watch",
      "sd": {
       "distset": -1
      },
@@ -1058,8 +1058,8 @@ window.STORY_DATA = {
     {
      "t": "\"영웅이 되러 왔지.\" — 사람들이 좋아할 대답을 한다",
      "check": "",
-     "s": "w1_alarm",
-     "f": "w1_alarm",
+     "s": "w1_watch",
+     "f": "w1_watch",
      "sd": {
       "distset": -1
      },
@@ -1080,8 +1080,8 @@ window.STORY_DATA = {
     {
      "t": "대답 대신 불씨만 바라본다",
      "check": "",
-     "s": "w1_alarm",
-     "f": "w1_alarm",
+     "s": "w1_watch",
+     "f": "w1_watch",
      "sd": {
       "distset": -1
      },
@@ -1435,8 +1435,8 @@ window.STORY_DATA = {
     {
      "t": "젖은 장작 냄새 속에서 아침을 맞는다",
      "check": "",
-     "s": "w1_after",
-     "f": "w1_after",
+     "s": "w1_bury",
+     "f": "w1_bury",
      "sd": {
       "distset": -1,
       "dist": -10
@@ -1467,8 +1467,8 @@ window.STORY_DATA = {
     {
      "t": "얼떨떨한 채로 아침을 맞는다",
      "check": "",
-     "s": "w1_after",
-     "f": "w1_after",
+     "s": "w1_bury",
+     "f": "w1_bury",
      "sd": {
       "distset": -1,
       "dist": -10
@@ -1670,8 +1670,8 @@ window.STORY_DATA = {
     {
      "t": "\"훌륭하군.\" — 그대로 걸게 한다",
      "check": "",
-     "s": "w2_recital",
-     "f": "w2_recital",
+     "s": "w2_sitting",
+     "f": "w2_sitting",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -1724,8 +1724,8 @@ window.STORY_DATA = {
     {
      "t": "화가와 악수하고 회랑을 나선다",
      "check": "",
-     "s": "w2_recital",
-     "f": "w2_recital",
+     "s": "w2_sitting",
+     "f": "w2_sitting",
      "sd": {
       "distset": -1,
       "tal": 1,
@@ -1757,8 +1757,8 @@ window.STORY_DATA = {
     {
      "t": "박수에 화답하며 잔을 든다",
      "check": "",
-     "s": "w2_faction",
-     "f": "w2_faction",
+     "s": "w2_feastend",
+     "f": "w2_feastend",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -1856,8 +1856,8 @@ window.STORY_DATA = {
     {
      "t": "시인의 어깨를 짚고 홀을 나선다",
      "check": "",
-     "s": "w2_faction",
-     "f": "w2_faction",
+     "s": "w2_feastend",
+     "f": "w2_feastend",
      "sd": {
       "distset": -1,
       "luck": 1,
@@ -1889,8 +1889,8 @@ window.STORY_DATA = {
     {
      "t": "잔을 내려놓고 자리를 뜬다",
      "check": "",
-     "s": "w2_faction",
-     "f": "w2_faction",
+     "s": "w2_feastend",
+     "f": "w2_feastend",
      "sd": {
       "distset": -1,
       "int": 1,
@@ -1922,8 +1922,8 @@ window.STORY_DATA = {
     {
      "t": "류트를 시인에게 돌려준다",
      "check": "",
-     "s": "w2_faction",
-     "f": "w2_faction",
+     "s": "w2_feastend",
+     "f": "w2_feastend",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -1954,8 +1954,8 @@ window.STORY_DATA = {
     {
      "t": "구석 자리로 돌아가 잔을 비운다",
      "check": "",
-     "s": "w2_faction",
-     "f": "w2_faction",
+     "s": "w2_feastend",
+     "f": "w2_feastend",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -2543,8 +2543,8 @@ window.STORY_DATA = {
     {
      "t": "갑옷을 입어 보고, 거울 앞에 선다",
      "check": "",
-     "s": "w2_orders",
-     "f": "w2_orders",
+     "s": "w2_dawn",
+     "f": "w2_dawn",
      "sd": {
       "distset": 0,
       "dist": -6
@@ -2619,8 +2619,8 @@ window.STORY_DATA = {
     {
      "t": "배속장에 서명해 준다",
      "check": "",
-     "s": "w2_orders",
-     "f": "w2_orders",
+     "s": "w2_dawn",
+     "f": "w2_dawn",
      "sd": {
       "distset": 0,
       "maxhp": 1,
@@ -2652,8 +2652,8 @@ window.STORY_DATA = {
     {
      "t": "목도리를 매고 잠자리에 든다",
      "check": "",
-     "s": "w2_orders",
-     "f": "w2_orders",
+     "s": "w2_dawn",
+     "f": "w2_dawn",
      "sd": {
       "distset": 0,
       "luck": 1,
@@ -2917,8 +2917,8 @@ window.STORY_DATA = {
     {
      "t": "무기를 내려놓고 마주 걸어 나간다",
      "check": "",
-     "s": "w3_meet",
-     "f": "w3_meet",
+     "s": "w3_shell",
+     "f": "w3_shell",
      "sd": {
       "distset": -1
      },
@@ -2939,8 +2939,8 @@ window.STORY_DATA = {
     {
      "t": "칼자루를 쥔 채 경계하며 다가간다",
      "check": "",
-     "s": "w3_meet",
-     "f": "w3_meet",
+     "s": "w3_shell",
+     "f": "w3_shell",
      "sd": {
       "distset": -1
      },
@@ -3114,8 +3114,8 @@ window.STORY_DATA = {
     {
      "t": "\"그래서 — 우리가 뭘 할 수 있지?\"",
      "check": "",
-     "s": "w3_crossroad",
-     "f": "w3_crossroad",
+     "s": "w3_between",
+     "f": "w3_between",
      "sd": {
       "distset": -1,
       "int": 1
@@ -3146,8 +3146,8 @@ window.STORY_DATA = {
     {
      "t": "장부를 옮겨 적어 품에 넣는다",
      "check": "",
-     "s": "w3_crossroad",
-     "f": "w3_crossroad",
+     "s": "w3_between",
+     "f": "w3_between",
      "sd": {
       "distset": -1,
       "int": 2
@@ -3178,8 +3178,8 @@ window.STORY_DATA = {
     {
      "t": "\"그자는 내가 끝낸다.\" — 이를 악문다",
      "check": "",
-     "s": "w3_crossroad",
-     "f": "w3_crossroad",
+     "s": "w3_between",
+     "f": "w3_between",
      "sd": {
       "distset": -1,
       "str": 2
@@ -3210,8 +3210,8 @@ window.STORY_DATA = {
     {
      "t": "페이지를 갈무리하고 이야기를 잇는다",
      "check": "",
-     "s": "w3_crossroad",
-     "f": "w3_crossroad",
+     "s": "w3_between",
+     "f": "w3_between",
      "sd": {
       "distset": -1,
       "mag": 2
@@ -3912,8 +3912,8 @@ window.STORY_DATA = {
     {
      "t": "천막을 나와, 트인 하늘 아래에서 새벽을 기다린다",
      "check": "",
-     "s": "w4_op",
-     "f": "w4_op",
+     "s": "w4_lines",
+     "f": "w4_lines",
      "sd": {
       "distset": -1,
       "dist": -8
@@ -3944,8 +3944,8 @@ window.STORY_DATA = {
     {
      "t": "약속대로, 평야 한복판에 창을 꽂고 멈춰 선다",
      "check": "",
-     "s": "w4_climax",
-     "f": "w4_climax",
+     "s": "w4_signal",
+     "f": "w4_signal",
      "sd": {
       "distset": -1,
       "dist": -12
@@ -3967,8 +3967,8 @@ window.STORY_DATA = {
     {
      "t": "명령대로 돌격해, 승리로 전쟁을 끝낸다",
      "check": "",
-     "s": "w4_climax",
-     "f": "w4_climax",
+     "s": "w4_signal",
+     "f": "w4_signal",
      "sd": {
       "distset": -1,
       "dist": -12
@@ -3990,8 +3990,8 @@ window.STORY_DATA = {
     {
      "t": "창을 버리고, 대열을 벗어나 안개 속으로 걷는다",
      "check": "",
-     "s": "w4_climax",
-     "f": "w4_climax",
+     "s": "w4_signal",
+     "f": "w4_signal",
      "sd": {
       "distset": -1,
       "dist": -12
@@ -4736,8 +4736,8 @@ window.STORY_DATA = {
     {
      "t": "병사들과 같은 진창에서 먹고 잔다",
      "check": "",
-     "s": "w3_recon",
-     "f": "w3_recon",
+     "s": "w3_reunion",
+     "f": "w3_reunion",
      "sd": {
       "distset": -1,
       "maxhp": 1,
@@ -4760,8 +4760,8 @@ window.STORY_DATA = {
     {
      "t": "참호를 돌며 방비의 허점을 점검한다",
      "check": "",
-     "s": "w3_recon",
-     "f": "w3_recon",
+     "s": "w3_reunion",
+     "f": "w3_reunion",
      "sd": {
       "distset": -1,
       "int": 1,
@@ -4785,8 +4785,8 @@ window.STORY_DATA = {
     {
      "t": "젖은 화약과 무기를 손질해 둔다",
      "check": "",
-     "s": "w3_recon",
-     "f": "w3_recon",
+     "s": "w3_reunion",
+     "f": "w3_reunion",
      "sd": {
       "distset": -1,
       "str": 1,
@@ -4818,8 +4818,8 @@ window.STORY_DATA = {
     {
      "t": "대열의 맨 앞에서 걸으며 병사들을 이끈다",
      "check": "",
-     "s": "w4_eve",
-     "f": "w4_eve",
+     "s": "w4_vigil",
+     "f": "w4_vigil",
      "sd": {
       "distset": -1,
       "str": 1,
@@ -4843,8 +4843,8 @@ window.STORY_DATA = {
     {
      "t": "지친 병사의 짐을 대신 져 준다",
      "check": "",
-     "s": "w4_eve",
-     "f": "w4_eve",
+     "s": "w4_vigil",
+     "f": "w4_vigil",
      "sd": {
       "distset": -1,
       "luck": 1,
@@ -4868,8 +4868,8 @@ window.STORY_DATA = {
     {
      "t": "홀로 뒤처져 다가올 새벽을 생각한다",
      "check": "",
-     "s": "w4_eve",
-     "f": "w4_eve",
+     "s": "w4_vigil",
+     "f": "w4_vigil",
      "sd": {
       "distset": -1,
       "int": 1,
@@ -4892,6 +4892,877 @@ window.STORY_DATA = {
    ],
    "img": "w4_march.png",
    "imgprompt": "an endless army column marching across a frozen plain toward a great battle, breath fogging, grim silent soldiers, heavy grey dawn"
+  },
+  {
+   "id": "w1_watch",
+   "text": "한밤의 보초. 목책 위에서 당신은 또래 신병 하나와 나란히 섰다. 라이라고 했다.\n \"고향에 여동생이 둘 있어요.\" 라이가 어둠 너머를 보며 말했다. \"전쟁 끝나면 방앗간을 다시 열 거예요. 형은요? 왜 여기 왔어요?\"\n 안개 아래 어딘가에서, 부러진 나뭇가지 소리가 났다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "라이의 고향 이야기에 귀 기울이며 친해진다",
+     "check": "",
+     "s": "w1_alarm",
+     "f": "w1_alarm",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "knows_rai",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "경계에 집중하라고 라이를 다잡는다",
+     "check": "",
+     "s": "w1_alarm",
+     "f": "w1_alarm",
+     "sd": {
+      "distset": -1,
+      "agi": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "knows_rai",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "\"방앗간은 도망치지 않아. 오늘 밤만 살아남자.\"",
+     "check": "",
+     "s": "w1_alarm",
+     "f": "w1_alarm",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "knows_rai",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w1_watch.png",
+   "imgprompt": "two young soldiers standing night watch on a palisade wall, one pointing at stars while talking of home, quiet lantern glow, fog below"
+  },
+  {
+   "id": "w1_bury",
+   "text": "새벽, 살아남은 자들이 죽은 자들을 묻었다. 얕은 구덩이, 흙 한 줌, 이름조차 못 붙인 나무 말뚝들.\n 라이는 살아 있었다. 그러나 그의 옆자리에서 함께 웃던 신병은 그러지 못했다. 라이가 흙 앞에 무릎을 꿇은 채 오래 일어나지 못했다.\n \"…영웅님. 이게 노래에 나오던 그 영광인가요?\" 라이가 젖은 눈으로 물었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "라이의 어깨를 짚고 함께 침묵한다",
+     "check": "",
+     "s": "w1_after",
+     "f": "w1_after",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "comforted_rai",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "죽은 이들의 이름을 하나하나 나무에 새긴다",
+     "check": "",
+     "s": "w1_after",
+     "f": "w1_after",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "carved_names",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "\"영광은 없어. 그래도 우린 산 사람을 지켜야 해.\"",
+     "check": "",
+     "s": "w1_after",
+     "f": "w1_after",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w1_bury.png",
+   "imgprompt": "soldiers digging shallow graves at dawn after a battle, rows of covered bodies, a young survivor kneeling in grief, cold grey light"
+  },
+  {
+   "id": "w2_sitting",
+   "text": "초상화 작업은 며칠에 걸쳐 이어졌다. 같은 자세로 몇 시간씩. 지루함 속에서 화가와 이런저런 이야기를 나눴다.\n \"영웅은 많이 그려 봤습니다.\" 화가가 붓을 놀리며 말했다. \"그런데 이상하죠. 다들 그림이 완성될 무렵엔, 그림 쪽이 진짜가 되고 사람 쪽이 가짜가 되더군요.\"\n 창밖에서 당신의 이름을 연호하는 소리가 아득히 들렸다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "화가의 말을 곱씹으며 앉아 있는다",
+     "check": "",
+     "s": "w2_recital",
+     "f": "w2_recital",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "painter_words",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "화가에게 이 도시 권력자들의 뒷이야기를 캐묻는다",
+     "check": "",
+     "s": "w2_recital",
+     "f": "w2_recital",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "화가가 흘린 권력자들의 소문",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "자세를 풀고 창가로 가 군중을 내려다본다",
+     "check": "",
+     "s": "w2_recital",
+     "f": "w2_recital",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w2_sitting.png",
+   "imgprompt": "a hero posing stiffly for a court painter over long hours, ornate hall, boredom and unease, afternoon light through tall windows"
+  },
+  {
+   "id": "w2_feastend",
+   "text": "연회가 끝으로 치달았다. 취한 귀족들이 탁자에 엎어지고, 악사들의 손이 느려졌다.\n 당신은 잠시 발코니로 나와 찬 밤공기를 마셨다. 발밑으로 도시의 불빛이 펼쳐졌고, 그 너머 어둠 속 어딘가에 전선이 있었다.\n 라이는, 그 신병은, 저 어둠 어디쯤에서 다시 보초를 서고 있을까.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "전선의 병사들을 생각하며 잔을 비운다",
+     "check": "",
+     "s": "w2_faction",
+     "f": "w2_faction",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "이 화려함이 무엇으로 지탱되는지 되짚어 본다",
+     "check": "",
+     "s": "w2_faction",
+     "f": "w2_faction",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "saw_the_cost",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "연회장으로 돌아가 끝까지 영웅을 연기한다",
+     "check": "",
+     "s": "w2_faction",
+     "f": "w2_faction",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w2_feastend.png",
+   "imgprompt": "the tail end of a lavish banquet, drunken nobles slumped at tables, a hero slipping out to a cold balcony overlooking the city at night"
+  },
+  {
+   "id": "w2_dawn",
+   "text": "출정 전 마지막 새벽, 당신은 성벽에 올라 동쪽을 바라보았다. 저 끝에, 당신이 곧 서게 될 진짜 전쟁이 있었다.\n 도시는 당신을 영웅으로 만들었다. 그러나 영웅이 향하는 곳은, 노래가 끝나고 사람이 죽는 자리였다.\n 등 뒤에서 마차가 준비되는 소리가 들렸다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "각오를 다지고 마차에 오른다",
+     "check": "",
+     "s": "w2_orders",
+     "f": "w2_orders",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "도시를 한 번 더 눈에 담는다 — 돌아올지 모르니",
+     "check": "",
+     "s": "w2_orders",
+     "f": "w2_orders",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "조용히 라이의 무사를 빈다",
+     "check": "",
+     "s": "w2_orders",
+     "f": "w2_orders",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "prayed_for_rai",
+     "reqflag": "knows_rai",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w2_dawn.png",
+   "imgprompt": "a hero standing alone at dawn on a city rampart in ceremonial armor, looking east toward the distant front, first pale light, quiet resolve"
+  },
+  {
+   "id": "w3_reunion",
+   "text": "참호를 돌던 당신은, 익숙한 얼굴 하나와 마주쳤다. 라이였다.\n 잿날에서 함께 보초를 섰던 그 신병은, 이제 눈매가 더 단단해져 있었다. \"영웅님! 살아 계셨네요.\" 그가 웃었지만, 그 웃음에는 예전의 방앗간 얘기를 하던 소년이 반쯤 남아 있지 않았다.\n \"여동생들 편지가 끊긴 지 오래예요.\" 그가 조용히 덧붙였다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "라이와 밤새 지난 일을 나눈다",
+     "check": "",
+     "s": "w3_recon",
+     "f": "w3_recon",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "rai_bond",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "라이에게 안전한 후방 보직을 알아봐 주겠다 약속한다",
+     "check": "",
+     "s": "w3_recon",
+     "f": "w3_recon",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "promised_rai",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "여동생들에게 부칠 편지를 대신 써 준다",
+     "check": "",
+     "s": "w3_recon",
+     "f": "w3_recon",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "tal": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "rai_letter",
+     "reqflag": "",
+     "additem": "라이가 맡긴 편지",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w3_reunion.png",
+   "imgprompt": "two soldiers recognizing each other in a muddy frontline trench, surprised weary reunion, one now a bit older and harder, grey rain"
+  },
+  {
+   "id": "w3_shell",
+   "text": "무인지대 한복판에서 당신이 그에게 다가서던 순간, 갑작스러운 포격이 시작됐다. 어느 쪽이 쏘았는지도 알 수 없었다.\n 당신과 잿빛 기사는, 얼떨결에 같은 포탄 구덩이로 굴러 들어가 몸을 웅크렸다. 적과 적이, 흙벽 하나를 사이에 두고 나란히 숨을 죽였다.\n 포성이 잦아들 때까지, 두 영웅은 서로의 거친 숨소리만 들었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "포격이 멎기를 함께 기다린다",
+     "check": "",
+     "s": "w3_meet",
+     "f": "w3_meet",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "먼저 손을 내밀어 그를 흙에서 끌어 올린다",
+     "check": "",
+     "s": "w3_meet",
+     "f": "w3_meet",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "pulled_ash_up",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "경계를 늦추지 않고 그를 살핀다",
+     "check": "",
+     "s": "w3_meet",
+     "f": "w3_meet",
+     "sd": {
+      "distset": -1,
+      "agi": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w3_shell.png",
+   "imgprompt": "two enemy soldiers forced to share the same shell crater as artillery falls around them in no mans land, uneasy proximity, smoke and mud"
+  },
+  {
+   "id": "w3_between",
+   "text": "이야기가 무르익을 무렵, 무인지대 저편에서 신음이 들렸다. 부상병 하나가 철조망에 걸린 채 죽어 가고 있었다 — 어느 쪽 병사인지도 분간되지 않았다.\n 두 영웅이 동시에 그쪽을 보았다. 그리고 말없이, 함께 그를 향해 기어갔다.\n 적과 적이 나란히 한 사람을 끌어내는 동안, 잠깐이지만 전쟁은 어디에도 없었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "부상병을 당신 쪽 참호로 넘긴다",
+     "check": "",
+     "s": "w3_crossroad",
+     "f": "w3_crossroad",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "saved_nomans",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "상처를 함께 싸매고 각자 방향으로 돌려보낸다",
+     "check": "",
+     "s": "w3_crossroad",
+     "f": "w3_crossroad",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "이런 순간이 왜 불가능해야 하는지 그에게 묻는다",
+     "check": "",
+     "s": "w3_crossroad",
+     "f": "w3_crossroad",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "questioned_war",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w3_between.png",
+   "imgprompt": "two enemy heroes together carrying a wounded soldier out of no mans land, momentary shared humanity, grey battlefield fog"
+  },
+  {
+   "id": "w4_vigil",
+   "text": "결전 전전날 밤, 라이가 당신의 모닥불로 찾아왔다. 손에는 반쯤 남은 술병과, 부치지 못한 편지 한 장이 들려 있었다.\n \"내일모레예요.\" 그가 불빛을 보며 말했다. \"…혹시 제가 못 돌아오면, 이 편지 좀 여동생들에게. 방앗간 얘긴 안 썼어요. 이젠 거짓말 같아서.\"\n 그가 편지를 내밀었다. 잿날의 그 밤 이후로, 라이는 참 많이 어른이 되어 있었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "편지를 받되, \"직접 부치게 될 거야\"라고 약속한다",
+     "check": "",
+     "s": "w4_eve",
+     "f": "w4_eve",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "rai_promise",
+     "reqflag": "",
+     "additem": "라이의 마지막 편지",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "라이와 밤새 술병을 나누며 웃는다",
+     "check": "",
+     "s": "w4_eve",
+     "f": "w4_eve",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "maxhp": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "rai_bond",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "라이를 내일 작전에서 빼내기로 마음먹는다",
+     "check": "",
+     "s": "w4_eve",
+     "f": "w4_eve",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "shield_rai",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_vigil.png",
+   "imgprompt": "soldiers keeping a quiet vigil around a low fire the night before a great battle, a hero and a companion sharing a last talk, dark and cold"
+  },
+  {
+   "id": "w4_lines",
+   "text": "동트기 전, 당신은 도열한 대열을 따라 걸었다. 수천의 얼굴이 당신을 지켜보았다 — 영웅이 두려워하면 자기들도 두려워해도 된다는 듯이.\n 무기를 점검하고, 겁먹은 눈들과 눈을 맞추고, 이름을 아는 이에게는 이름을 불러 주었다. 라이도 그 대열 어딘가에 서 있었다.\n 뿔피리가 울리기까지, 얼마 남지 않았다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "대열 앞에 서서 짧고 진솔한 말을 남긴다",
+     "check": "",
+     "s": "w4_op",
+     "f": "w4_op",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "honest_speech_lines",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "말없이 한 사람 한 사람과 눈을 맞춘다",
+     "check": "",
+     "s": "w4_op",
+     "f": "w4_op",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "선두의 위치를 다시 점검하며 각오를 다진다",
+     "check": "",
+     "s": "w4_op",
+     "f": "w4_op",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "dist": -3
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_lines.png",
+   "imgprompt": "a commander walking the front lines before dawn among rows of soldiers checking gear, tense pre-battle silence, breath fogging in cold air"
+  },
+  {
+   "id": "w4_signal",
+   "text": "뿔피리가 길게 울렸다. 얼어붙은 평야 위로, 두 군대의 수만 발이 동시에 첫걸음을 뗐다.\n 당신은 브란군 선두에서, 잿빛 기사는 카렐군 선두에서, 서로를 향해 걸었다. 두 사람 사이의 거리가 좁혀질수록, 세상의 소리가 멀어졌다.\n 무인지대에서 나눈 말, 함께 끌어낸 부상병, 서로의 지친 눈 — 그 모든 것이 이 한 걸음에 얹혔다. 이제 곧, 당신은 당신의 전쟁을 고른다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "그와의 거리가 열 걸음 남은 지점에서 — 멈춘다",
+     "check": "",
+     "s": "w4_climax",
+     "f": "w4_climax",
+     "sd": {
+      "distset": -1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "그와의 거리가 열 걸음 남은 지점에서 — 마주 본다",
+     "check": "",
+     "s": "w4_climax",
+     "f": "w4_climax",
+     "sd": {
+      "distset": -1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_signal.png",
+   "imgprompt": "the tense instant before two armies clash at dawn, horns raised, two lone heroes stepping into the gap, the whole plain holding its breath"
   }
  ]
 };
