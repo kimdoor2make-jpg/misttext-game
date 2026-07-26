@@ -3379,16 +3379,16 @@ window.STORY_DATA = {
   },
   {
    "id": "w3_end_pact",
-   "text": "두 영웅이, 두 진영 몰래 손을 맞잡았다.\n \"다음 큰 전투에서, 우리 둘이 동시에 멈춰 서는 거야. 영웅이 싸우지 않으면 병사도 싸울 이유를 잃지. 상단의 장부에 처음으로 손해가 찍히게 하자.\"\n 위험한 밀약이었다. 발각되면 양쪽 모두에게 배신자다. 하지만 처음으로 — 당신은 남이 써 준 대본이 아니라, 당신이 고른 길 위에 서 있었다.\n\n — 3장 「거울 전선」 끝. 4장 「나의 전쟁」 준비 중 —",
-   "ending": true,
+   "text": "두 영웅이, 두 진영 몰래 손을 맞잡았다.\n \"다음 큰 전투에서, 우리 둘이 동시에 멈춰 서는 거야. 영웅이 싸우지 않으면 병사도 싸울 이유를 잃지. 상단의 장부에 처음으로 손해가 찍히게 하자.\"\n 위험한 밀약이었다. 발각되면 양쪽 모두에게 배신자다. 하지만 처음으로 — 당신은 남이 써 준 대본이 아니라, 당신이 고른 길 위에 서 있었다.\n\n — 3장 「거울 전선」 끝 —",
+   "ending": false,
    "choices": [
     {
-     "t": "다른 삶으로 다시 시작한다",
+     "t": "결전의 날로 — 4장 「나의 전쟁」",
      "check": "",
-     "s": "cc_parent",
-     "f": "cc_parent",
+     "s": "w4_intro",
+     "f": "w4_intro",
      "sd": {
-      "distset": -1
+      "distset": 50
      },
      "fd": {
       "distset": -1
@@ -3410,7 +3410,710 @@ window.STORY_DATA = {
   },
   {
    "id": "w3_end_wait",
-   "text": "당신은 각자의 참호로 돌아갔다. 겉으로는 아무 일도 없었다. 무용담은 계속 불릴 것이고, 초상화는 계속 걸릴 것이다.\n 하지만 당신의 안에서 무언가가 바뀌었다. 이제 당신은 이 전쟁이 무엇을 위한 것인지 알고, 무인지대 저편에 당신과 같은 사람이 있다는 것을 안다.\n 아직은 때가 아니다. 그러나 때는 온다 — 당신이 고를 때가.\n\n — 3장 「거울 전선」 끝. 4장 「나의 전쟁」 준비 중 —",
+   "text": "당신은 각자의 참호로 돌아갔다. 겉으로는 아무 일도 없었다. 무용담은 계속 불릴 것이고, 초상화는 계속 걸릴 것이다.\n 하지만 당신의 안에서 무언가가 바뀌었다. 이제 당신은 이 전쟁이 무엇을 위한 것인지 알고, 무인지대 저편에 당신과 같은 사람이 있다는 것을 안다.\n 아직은 때가 아니다. 그러나 때는 온다 — 당신이 고를 때가.\n\n — 3장 「거울 전선」 끝 —",
+   "ending": false,
+   "choices": [
+    {
+     "t": "결전의 날로 — 4장 「나의 전쟁」",
+     "check": "",
+     "s": "w4_intro",
+     "f": "w4_intro",
+     "sd": {
+      "distset": 50
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w3_end_wait.png",
+   "imgprompt": "lone hero returning to his trench at dusk looking back at the enemy line, a secret understanding carried quietly, brooding grey sky"
+  },
+  {
+   "id": "w4_intro",
+   "text": "겨울의 초입, 사령부가 전쟁을 끝낼 \"대공세\"를 선포했다. 양국이 국경의 마지막 평야에 모든 것을 쏟아붓는다.\n 이기면 전쟁이 끝난다고 했다. 지면 — 그런 말은 아무도 하지 않았다.\n 그리고 당신은 안다. 이 공세가 끝나는 자리에, 당신이 집을 나서며 품었던 그것이 기다리고 있다는 것을.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "결전 전야의 야영지로 향한다",
+     "check": "",
+     "s": "w4_eve",
+     "f": "w4_eve",
+     "sd": {
+      "distset": -1,
+      "dist": -6
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_intro.png",
+   "imgprompt": "night before a great battle, vast war camp with countless campfires on a dark plain, ominous grey clouds, a lone commander looking toward the enemy lines"
+  },
+  {
+   "id": "w4_eve",
+   "text": "전야의 야영지는 이상하리만치 조용했다. 누군가는 칼을 갈고, 누군가는 집으로 부치지 못할 편지를 썼다.\n 그 고요 속에서, 당신을 길로 이끌었던 그 이유가 다시 고개를 들었다. 내일이면 — 공적인 전쟁과 당신만의 전쟁이, 같은 새벽에 겹친다.\n 오늘 밤, 당신은 무엇을 마주할 것인가.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "원수가 이 공세의 지휘를 맡았다 — 그의 천막으로 향한다",
+     "check": "",
+     "s": "w4_revenge",
+     "f": "w4_revenge",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "revenge",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "병기고에 그 마법서의 원본이 있다 — 몰래 잠입한다",
+     "check": "",
+     "s": "w4_grimoire",
+     "f": "w4_grimoire",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "grimoire",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "종군 기록관이 재의 상단 문서를 태우려 한다 — 그를 찾아간다",
+     "check": "",
+     "s": "w4_truth",
+     "f": "w4_truth",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "truth",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "사면장이 도착했다 — 배신의 대가로 과거를 지워 준다는",
+     "check": "",
+     "s": "w4_wanted",
+     "f": "w4_wanted",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "wanted",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "사령부가 미리 \"종전 축가\"를 준비하라 명했다 — 승리는 정해져 있다는 뜻이다",
+     "check": "",
+     "s": "w4_stage",
+     "f": "w4_stage",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "stage",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "작전 브리핑 천막으로 곧장 향한다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_eve.png",
+   "imgprompt": "restless war camp on the eve of battle, soldiers sharpening blades and writing letters home by firelight, tense quiet dread"
+  },
+  {
+   "id": "w4_revenge",
+   "text": "천막 안, 그 이름이 지도를 짚으며 내일의 진형을 짜고 있었다. 당신의 가족을 앗아 가고 훈장을 받은 손이, 이제 수천의 목숨을 옮기고 있었다.\n 지금 칼을 뽑으면 원수는 죽는다. 그러나 지휘관을 잃은 공세는 무너지고, 더 많은 병사가 그 대가를 치른다.\n 복수와 전장이, 칼끝 하나에 함께 얹혔다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "오늘 밤은 물러선다 — 그의 죄를 전장 밖에서 갚기로 한다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "revenge_stayed",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "증거를 사령부에 흘려, 그를 법으로 끌어내린다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "luck": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "revenge_exposed",
+     "reqflag": "",
+     "additem": "원수의 이중 첩보 증거",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_revenge.png",
+   "imgprompt": "a hero standing at the entrance of a commander tent at night, hand on sword hilt, the commander unaware inside by lantern light, cold tension"
+  },
+  {
+   "id": "w4_grimoire",
+   "text": "제7 병기고의 가장 깊은 곳, 사슬에 감긴 마법서 원본이 있었다. 당신이 들고 다닌 찢긴 페이지가, 제 몸을 알아보고 뜨겁게 떨렸다.\n 군은 이 책을 통째로 녹여 대공세의 결전 병기를 만들려 했다. 책이 완전히 사라지기 전, 마지막 밤이었다.\n 페이지를 제자리에 맞추자, 책이 처음으로 온전한 한 줄을 당신에게 읽어 주었다. \"이름을 아는 자만이 나를 닫을 수 있다.\"",
+   "ending": false,
+   "choices": [
+    {
+     "t": "책을 통째로 품고 병기고를 빠져나온다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "mag": 2,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "saved_grimoire",
+     "reqflag": "",
+     "additem": "온전한 마법서",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "결전 병기의 문양을 조용히 어긋나게 새겨 둔다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "mag": 1,
+      "int": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "sabotaged_weapon",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_grimoire.png",
+   "imgprompt": "a hero deep inside a chained armory reaching a whole ancient grimoire on an altar, magical runes glowing, forbidden reunion"
+  },
+  {
+   "id": "w4_truth",
+   "text": "종군 기록관은 화로 앞에서 서류 뭉치를 태우려던 참이었다. 불빛에 드러난 봉인 — 재의 상단의 것이었다.\n \"…당신이군요.\" 그가 손을 멈췄다. \"이걸 태우라는 명이 위에서 내려왔소. 태우면 나는 살고, 태우지 않으면 우리 둘 다 죽지.\"\n 전쟁의 진짜 주인을 증명할 마지막 종이가, 화로 위에서 흔들리고 있었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "불에서 서류를 낚아채 품는다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "int": 2,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "saved_ledger",
+     "reqflag": "",
+     "additem": "재의 상단 원본 장부",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "기록관에게 사본만 부탁하고, 원본은 태우게 둔다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "luck": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "copied_ledger",
+     "reqflag": "",
+     "additem": "장부 사본(재확인)",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_truth.png",
+   "imgprompt": "a war scribe about to burn documents in a brazier at night, a hero stopping him, papers revealing ledgers and seals, firelight"
+  },
+  {
+   "id": "w4_wanted",
+   "text": "붉은 밀랍의 사면장. 당신의 옛 이름에 붙은 모든 죄를 지워 준다는 약속이었다. 대가는 하나 — 내일 공세에서, 특정 부대를 \"실수로\" 사지에 밀어 넣는 것.\n \"당신은 이제 영웅이오. 영웅에게 과거는 사치지.\" 밀사가 웃었다. \"새 이름으로 새 삶을. 나쁘지 않은 거래 아니오?\"\n 당신이 두고 온 이름이, 다른 이들의 목숨과 저울에 함께 올랐다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "사면장을 밀사의 얼굴에 되던진다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "str": 1,
+      "luck": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "refused_pardon",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "사면장을 받되, 밀사가 지목한 부대에 몰래 후퇴로를 열어 둔다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "int": 1,
+      "agi": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "gamed_pardon",
+     "reqflag": "",
+     "additem": "왕실 사면장",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_wanted.png",
+   "imgprompt": "a sealed royal pardon letter offered by a shadowy official in a tent at night, a hero hesitating, heavy moral weight"
+  },
+  {
+   "id": "w4_stage",
+   "text": "사령부가 건넨 \"종전 축가\"의 초안. 아직 벌어지지도 않은 승리가, 이미 운율까지 맞춰져 있었다.\n 승리가 정해져 있다는 건, 병사들의 죽음도 이미 계산에 들어가 있다는 뜻이었다. 당신의 목소리로, 그 계산을 아름답게 포장하라는 명이었다.\n 류트를 쥔 손이 떨렸다. 당신은 사람을 붙드는 노래를 안다 — 그렇다면, 풀어 주는 노래도 부를 수 있을까.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "축가 대신, 죽을 이들의 이름을 부르는 노래를 준비한다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "tal": 2,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "song_of_names",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "축가를 부르되, 가사 속에 진실 한 소절을 숨겨 넣는다",
+     "check": "",
+     "s": "w4_brief",
+     "f": "w4_brief",
+     "sd": {
+      "distset": -1,
+      "tal": 1,
+      "int": 1,
+      "dist": -4
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "hidden_verse",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_stage.png",
+   "imgprompt": "a bard hero holding a lute staring at a pre-written victory ballad by candlelight, unease that victory is already scripted, dark tent"
+  },
+  {
+   "id": "w4_brief",
+   "text": "작전 브리핑. 지도 위에서 수천의 목숨이 화살표 몇 개로 정리되었다.\n 핵심은 새벽의 정면 돌격. 양국의 \"영웅\"이 각자 선두에 서서 병사들을 이끌기로 되어 있었다. 영웅이 앞장서면 병사들은 죽음으로 따라온다 — 그것이 영웅의 진짜 쓸모였다.\n 재의 기사도, 지금쯤 저편에서 같은 지도를 보고 있을 것이다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "천막을 나와, 트인 하늘 아래에서 새벽을 기다린다",
+     "check": "",
+     "s": "w4_op",
+     "f": "w4_op",
+     "sd": {
+      "distset": -1,
+      "dist": -8
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_brief.png",
+   "imgprompt": "pre-dawn war briefing tent, commanders around a battle map lit by lanterns, a hero listening grimly, the plan for a great offensive"
+  },
+  {
+   "id": "w4_op",
+   "text": "새벽. 얼어붙은 평야를 사이에 두고 두 군대가 마주 섰다. 뿔피리가 울리고, 당신은 브란군 선두로 걸어 나갔다.\n 안개 낀 반대편에서 — 잿빛 갑옷 하나가, 카렐군 선두로 걸어 나오고 있었다. 재의 기사.\n 두 군대의 수만 눈이 두 영웅을 지켜보았다. 영웅이 부딪치면 전쟁이 시작되고, 영웅이 멈추면 — 무슨 일이 일어날지, 아무도 몰랐다.\n 이 새벽, 당신의 전쟁은 당신이 고른다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "약속대로, 평야 한복판에 창을 꽂고 멈춰 선다",
+     "check": "",
+     "s": "w4_climax",
+     "f": "w4_climax",
+     "sd": {
+      "distset": -1,
+      "dist": -12
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "chose_stop",
+     "reqflag": "pact_ash",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "명령대로 돌격해, 승리로 전쟁을 끝낸다",
+     "check": "",
+     "s": "w4_climax",
+     "f": "w4_climax",
+     "sd": {
+      "distset": -1,
+      "dist": -12
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "chose_charge",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "창을 버리고, 대열을 벗어나 안개 속으로 걷는다",
+     "check": "",
+     "s": "w4_climax",
+     "f": "w4_climax",
+     "sd": {
+      "distset": -1,
+      "dist": -12
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "chose_leave",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_op.png",
+   "imgprompt": "dawn of a massive battle, two armies facing across a frozen plain, two lone heroes stepping out ahead of their lines into the gap, breath fogging"
+  },
+  {
+   "id": "w4_climax",
+   "text": "당신의 선택이 평야를 가로질러 번져 갔다.\n 수만의 병사가 당신의 등을, 당신의 걸음을, 당신의 침묵을 읽으려 했다. 오랫동안 남이 써 준 이야기를 살아온 당신이 — 처음으로, 제 손으로 다음 문장을 쓰는 순간이었다.\n 이것이 당신의 이야기의 끝이자, 당신이라는 사람의 시작이었다.",
+   "ending": false,
+   "choices": [
+    {
+     "t": "멈춤이 번진다 — 전쟁을 멈춘 자로 남는다",
+     "check": "",
+     "s": "w4_end_stop",
+     "f": "w4_end_stop",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "chose_stop",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "승리한다 — 그리고 환호 속에서 내 진짜 이름을 외친다",
+     "check": "",
+     "s": "w4_end_named",
+     "f": "w4_end_named",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "chose_charge",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "승리한다 — 동상이 세워지고, 나는 그 그림자로 남는다",
+     "check": "",
+     "s": "w4_end_hollow",
+     "f": "w4_end_hollow",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "chose_charge",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    },
+    {
+     "t": "아무도 모르게 사라진다 — 전쟁도 영웅도 아닌 나로",
+     "check": "",
+     "s": "w4_end_free",
+     "f": "w4_end_free",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "chose_leave",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_climax.png",
+   "imgprompt": "the decisive moment on a battlefield at dawn, everything holding its breath, a hero at the center of fate, dramatic pale light breaking through clouds"
+  },
+  {
+   "id": "w4_end_stop",
+   "text": "당신이 창을 꽂고 멈춰 서자, 반대편의 재의 기사도 멈췄다. 두 선두가 움직이지 않자, 뒤따르던 수만의 발이 얼어붙었다.\n 영웅이 싸우지 않는 전쟁을, 병사들은 어떻게 시작해야 할지 몰랐다. 어색한 침묵이 평야를 덮었고 — 그 침묵 속으로, 첫눈이 내리기 시작했다.\n 재의 상단의 장부에, 처음으로 손해가 찍히는 날이었다.\n\n【결말 · 잿날의 중재자】\n 당신은 영웅이기를 그만두고, 전쟁을 멈춘 사람으로 남았다. 아무도 당신의 노래를 부르지 않겠지만 — 살아남은 이들이 당신의 이름을 기억할 것이다.",
    "ending": true,
    "choices": [
     {
@@ -3436,8 +4139,101 @@ window.STORY_DATA = {
      "usebonus": ""
     }
    ],
-   "img": "w3_end_wait.png",
-   "imgprompt": "lone hero returning to his trench at dusk looking back at the enemy line, a secret understanding carried quietly, brooding grey sky"
+   "img": "w4_end_stop.png",
+   "imgprompt": "two enemy heroes standing still in the middle of a battlefield as both armies hesitate and lower their weapons, snow beginning to fall, fragile peace"
+  },
+  {
+   "id": "w4_end_named",
+   "text": "당신은 돌격했고, 이겼다. 전쟁이 끝났다.\n 사람들이 만들어 준 영웅의 이름으로 환호가 쏟아지던 순간 — 당신은 투구를 벗고, 당신이 집을 나서며 두고 온 진짜 이름을 하늘에 외쳤다.\n 잠시 광장이 어리둥절했다. 그리고 누군가 그 이름을 따라 불렀고, 또 누군가 따라 불렀다. 노래가 처음으로, 진짜 당신을 향하기 시작했다.\n\n【결말 · 이름을 돌려받은 영웅】\n 당신은 만들어진 이야기를 이기고, 그 이야기 위에 당신의 이름을 다시 새겼다. 영웅으로 남되 — 남이 아닌, 당신으로.",
+   "ending": true,
+   "choices": [
+    {
+     "t": "다른 삶으로 다시 시작한다",
+     "check": "",
+     "s": "cc_parent",
+     "f": "cc_parent",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_end_named.png",
+   "imgprompt": "a victorious hero on a battlefield at dawn removing his helmet and shouting his own name to the sky, soldiers cheering, sunlight breaking through"
+  },
+  {
+   "id": "w4_end_hollow",
+   "text": "당신은 돌격했고, 이겼다. 전쟁이 끝났다.\n 광장에 당신의 동상이 세워졌다 — 초상화 속 그 거인의 모습으로. 사람들은 동상을 우러렀고, 축가를 불렀고, 그 앞에 꽃을 놓았다.\n 그리고 진짜 당신은, 동상의 그림자 아래를 지나며 아무에게도 알아보이지 않았다. 당신이 이긴 것은 전쟁이었지, 당신을 삼킨 이야기가 아니었다.\n\n【결말 · 빈 갑옷】\n 영웅은 영원히 남았다. 다만 그 안에 당신은 없었다. 당신의 이름을, 이제 당신조차 잘 기억하지 못한다.",
+   "ending": true,
+   "choices": [
+    {
+     "t": "다른 삶으로 다시 시작한다",
+     "check": "",
+     "s": "cc_parent",
+     "f": "cc_parent",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_end_hollow.png",
+   "imgprompt": "a giant heroic bronze statue being erected in a plaza while the real weary man stands small and unnoticed in its shadow, grey melancholy"
+  },
+  {
+   "id": "w4_end_free",
+   "text": "당신은 창을 버리고 대열을 벗어났다. 아무도 영웅이 그렇게 걸어 나가리라 생각하지 못했기에, 아무도 당신을 막지 않았다.\n 안개가 당신을 삼켰다. 등 뒤에서 전쟁이 어떻게 되었는지 — 당신은 끝내 돌아보지 않았다.\n 갑옷도, 깃발도, 무용담도 길 위에 두고 왔다. 남은 것은 오직, 당신이 처음 집을 나설 때 품었던 그 마음 하나뿐이었다.\n\n【결말 · 무명의 자유】\n 당신은 영웅도, 전쟁도, 남이 써 준 이야기도 아닌 것이 되었다. 그저 당신 자신 — 그것이, 당신이 정말로 찾아 나선 것이었다.",
+   "ending": true,
+   "choices": [
+    {
+     "t": "다른 삶으로 다시 시작한다",
+     "check": "",
+     "s": "cc_parent",
+     "f": "cc_parent",
+     "sd": {
+      "distset": -1
+     },
+     "fd": {
+      "distset": -1
+     },
+     "cost": 0,
+     "mcost": 0,
+     "setreason": "",
+     "reqreason": "",
+     "setflag": "",
+     "reqflag": "",
+     "additem": "",
+     "lead": "",
+     "reqitem": "",
+     "usebonus": ""
+    }
+   ],
+   "img": "w4_end_free.png",
+   "imgprompt": "a lone figure walking away into morning fog leaving armor and banner behind on an empty road, open horizon, quiet freedom"
   }
  ]
 };

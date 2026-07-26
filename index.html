@@ -85,6 +85,15 @@
   .rbar-fill { height: 100%; width: 100%; transition: width .4s; }
   .bar-num { font-size: 13px; font-variant-numeric: tabular-nums; min-width: 48px; text-align: right; }
 
+  /* ---------- 상단 상태바 고정 ---------- */
+  #statusbar {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--bg);
+    padding: 12px 0 8px;
+    margin-top: -12px;
+    box-shadow: 0 6px 10px -6px rgba(42, 38, 32, .45);
+  }
+
   /* ---------- 진행 바 ---------- */
   #progress-wrap { display: flex; align-items: center; gap: 6px; margin-top: 12px; }
   #progress {
@@ -188,23 +197,14 @@
   }
   #toast.show { opacity: 1; }
 
-  /* ---------- 능력치 상승 +N 배지 ---------- */
-  .gain-badge {
-    position: fixed; z-index: 30;
-    transform: translate(-50%, 0);
-    color: #fff; background: var(--green);
-    font-size: 14px; font-weight: bold;
-    padding: 1px 8px; border-radius: 3px;
-    pointer-events: none; white-space: nowrap;
-    box-shadow: 0 1px 4px rgba(0,0,0,.35);
-    opacity: 1;
-    transition: transform 2.8s cubic-bezier(.2,.7,.3,1), opacity 2.8s ease-in;
+  /* ---------- 능력치 상승 +N (숫자 옆 인라인) ---------- */
+  .ng { display: inline-flex; align-items: baseline; gap: 4px; }
+  .gain {
+    color: var(--green); font-weight: bold; font-size: 12px;
+    font-style: normal; white-space: nowrap; opacity: 0;
   }
-  .gain-badge.rise { transform: translate(-50%, -34px); opacity: 0; }
-  @media (prefers-reduced-motion: reduce) {
-    .gain-badge { transition: opacity 2.8s ease-in; }
-    .gain-badge.rise { transform: translate(-50%, 0); opacity: 0; }
-  }
+  .gain.on { opacity: 1; }
+  .gain.fade { opacity: 0; transition: opacity .45s ease-out; }
 
   /* ---------- 가방 ---------- */
   #bag-overlay {
@@ -247,6 +247,7 @@
 </style>
 
 <div id="game">
+  <div id="statusbar">
   <header>
     <div id="portrait">이</div>
     <div class="head-right">
@@ -256,22 +257,23 @@
         <button class="icon-btn" id="btn-reset">처음</button>
       </div>
       <div class="stat-grid">
-        <div class="stat-cell"><span style="color:var(--red)">근력</span><b id="v-str">5</b></div>
-        <div class="stat-cell"><span style="color:var(--blue)">마력</span><b id="v-mag">5</b></div>
-        <div class="stat-cell"><span style="color:var(--purple)">지능</span><b id="v-int">5</b></div>
-        <div class="stat-cell"><span style="color:var(--green)">민첩</span><b id="v-agi">5</b></div>
-        <div class="stat-cell"><span style="color:var(--gold)">운</span><b id="v-luck">5</b></div>
-        <div class="stat-cell"><span style="color:var(--ember)">재능</span><b id="v-tal">5</b></div>
-        <div class="stat-cell"><span style="color:var(--gold)">금화</span><b id="v-gold">6</b></div>
+        <div class="stat-cell"><span style="color:var(--red)">근력</span><span class="ng"><b id="v-str">5</b><i class="gain" id="g-str"></i></span></div>
+        <div class="stat-cell"><span style="color:var(--blue)">마력</span><span class="ng"><b id="v-mag">5</b><i class="gain" id="g-mag"></i></span></div>
+        <div class="stat-cell"><span style="color:var(--purple)">지능</span><span class="ng"><b id="v-int">5</b><i class="gain" id="g-int"></i></span></div>
+        <div class="stat-cell"><span style="color:var(--green)">민첩</span><span class="ng"><b id="v-agi">5</b><i class="gain" id="g-agi"></i></span></div>
+        <div class="stat-cell"><span style="color:var(--gold)">운</span><span class="ng"><b id="v-luck">5</b><i class="gain" id="g-luck"></i></span></div>
+        <div class="stat-cell"><span style="color:var(--ember)">재능</span><span class="ng"><b id="v-tal">5</b><i class="gain" id="g-tal"></i></span></div>
+        <div class="stat-cell"><span style="color:var(--gold)">금화</span><span class="ng"><b id="v-gold">6</b><i class="gain" id="g-gold"></i></span></div>
       </div>
     </div>
   </header>
-  <div class="bar-row"><span class="bar-label" style="color:var(--red)">생명</span><div class="rbar"><div class="rbar-fill" id="hp-fill" style="background:var(--red)"></div></div><b class="bar-num" id="hp-num">12/12</b></div>
-  <div class="bar-row"><span class="bar-label" style="color:var(--blue)">마력</span><div class="rbar"><div class="rbar-fill" id="mp-fill" style="background:var(--blue)"></div></div><b class="bar-num" id="mp-num">6/6</b></div>
+  <div class="bar-row"><span class="bar-label" style="color:var(--red)">생명</span><div class="rbar"><div class="rbar-fill" id="hp-fill" style="background:var(--red)"></div></div><b class="bar-num" id="hp-num">12/12</b><i class="gain" id="g-hp"></i></div>
+  <div class="bar-row"><span class="bar-label" style="color:var(--blue)">마력</span><div class="rbar"><div class="rbar-fill" id="mp-fill" style="background:var(--blue)"></div></div><b class="bar-num" id="mp-num">6/6</b><i class="gain" id="g-mp"></i></div>
 
   <div id="progress-wrap">
     <div id="progress"><div id="progress-fill"></div></div>
     <div id="progress-cap"></div>
+  </div>
   </div>
 
   <div id="illust"><img id="illust-img" alt=""></div>
@@ -329,6 +331,19 @@ function newGame() {
 
 function chance(stat, bonus) {
   return Math.min(95, Math.max(5, 30 + P[stat] * 2.2 + (bonus || 0)));
+}
+
+/* 진행 바 = 게임 전체 진척도 (장 단위). 새 장이 추가되면 STORY_CHAPTERS만 늘리면 됨 */
+const STORY_CHAPTERS = 4; // w1~w4
+function overallProgress() {
+  let act = 0;
+  if (nodeId.startsWith('w1_')) act = 1;
+  else if (nodeId.startsWith('w2_')) act = 2;
+  else if (nodeId.startsWith('w3_')) act = 3;
+  else if (nodeId.startsWith('w4_')) act = 4;
+  if (act === 0) return 0; // 창작 단계(인생 선택) — 여정 시작 전
+  const within = Math.max(0, Math.min(1, 1 - P.dist / 50));
+  return Math.min(1, (act - 1 + within) / STORY_CHAPTERS);
 }
 
 /* 장비 판정 보너스: usebonus "아이템명:15;다른아이템:10" — 소지한 것만 합산 */
@@ -389,32 +404,25 @@ function pick(c) {
   showGains(before); // 능력치 상승 +N 배지 (render 후, 헤더 갱신된 상태에서)
 }
 
-/* 능력치 상승 시 해당 칸 위로 +N 배지가 떠오르며 3초간 표시 */
+/* 능력치 상승 시 숫자 바로 옆에 +N을 3초간 표시 */
 function showGains(before) {
-  const cells = [
-    ['str', 'v-str'], ['mag', 'v-mag'], ['int', 'v-int'],
-    ['agi', 'v-agi'], ['luck', 'v-luck'], ['tal', 'v-tal'], ['gold', 'v-gold']
-  ];
-  cells.forEach(([k, id]) => {
-    const d = P[k] - before[k];
-    if (d > 0) floatGain($(id).parentElement, '+' + d);
-  });
-  const dHp = P.maxHp - before.maxHp || P.hp - before.hp;
-  if (dHp > 0) floatGain($('hp-num'), '+' + dHp);
-  const dMp = P.maxMp - before.maxMp || P.mp - before.mp;
-  if (dMp > 0) floatGain($('mp-num'), '+' + dMp);
+  const cells = ['str', 'mag', 'int', 'agi', 'luck', 'tal', 'gold'];
+  cells.forEach(k => { const d = P[k] - before[k]; if (d > 0) showGain('g-' + k, d); });
+  const dHp = (P.maxHp - before.maxHp) || (P.hp - before.hp);
+  if (dHp > 0) showGain('g-hp', dHp);
+  const dMp = (P.maxMp - before.maxMp) || (P.mp - before.mp);
+  if (dMp > 0) showGain('g-mp', dMp);
 }
 
-function floatGain(anchor, text) {
-  const r = anchor.getBoundingClientRect();
-  const b = document.createElement('div');
-  b.className = 'gain-badge';
-  b.textContent = text;
-  b.style.left = (r.right - 4) + 'px';
-  b.style.top = (r.top - 2) + 'px';
-  document.body.appendChild(b);
-  requestAnimationFrame(() => b.classList.add('rise'));
-  setTimeout(() => b.remove(), 3000);
+function showGain(id, amount) {
+  const el = $(id);
+  if (!el) return;
+  clearTimeout(el._t1); clearTimeout(el._t2);
+  el.textContent = '+' + amount;
+  el.classList.remove('fade');
+  el.classList.add('on');
+  el._t1 = setTimeout(() => el.classList.add('fade'), 2550);
+  el._t2 = setTimeout(() => { el.classList.remove('on', 'fade'); el.textContent = ''; }, 3050);
 }
 
 /* ================= 렌더 ================= */
@@ -429,7 +437,7 @@ function render() {
   $('hp-num').textContent = P.hp + '/' + P.maxHp;
   $('mp-fill').style.width = (100 * P.mp / P.maxMp) + '%';
   $('mp-num').textContent = P.mp + '/' + P.maxMp;
-  $('progress-fill').style.width = ((1 - P.dist / 50) * 100) + '%';
+  $('progress-fill').style.width = (overallProgress() * 100) + '%';
 
   // 노드 삽화 (img/ 폴더에 파일이 있을 때만 표시)
   const ill = $('illust'), illImg = $('illust-img');
