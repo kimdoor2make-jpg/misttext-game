@@ -1,0 +1,354 @@
+{
+  "id": "husband",
+  "uid": "char-husband-2d9c0915",
+  "name": "남편",
+  "nickname": "동동이",
+  "traits": [
+    "안경",
+    "진한 갈색 털"
+  ],
+  "baseAsset": "husband_stand",
+  "nativeView": "r45",
+  "identity": {
+    "policy": "표정·행동은 자유롭게 바꾸되 아래 항목은 허용 오차 안에서만 변한다. 값은 마스터 실측이며 사용자 승인 없이 바뀌지 않는다.",
+    "locked": {
+      "silhouetteAspect": {
+        "value": 0.8813,
+        "tol": 0.1,
+        "label": "몸 전체 가로세로 비율(머리·몸통 형태)"
+      },
+      "headBodyRatio": {
+        "value": 0.581,
+        "tol": 0.1,
+        "label": "머리 비율"
+      },
+      "eyeSpacingRel": {
+        "value": 0.2784,
+        "tol": 0.1,
+        "label": "눈 간격"
+      },
+      "eyeYRel": {
+        "value": 0.2143,
+        "tol": 0.1,
+        "label": "눈 높이"
+      },
+      "eyeLenRel": {
+        "value": 0.0931,
+        "tol": 0.2,
+        "label": "눈 크기(길이)"
+      },
+      "muzzleWidthRel": {
+        "value": 0.3159,
+        "tol": 0.12,
+        "label": "주둥이 크기"
+      },
+      "noseMouthHeightRel": {
+        "value": 0.1414,
+        "tol": 0.15,
+        "label": "코·입 세로 길이"
+      },
+      "lineWidthRel": {
+        "value": 0.02051,
+        "tol": 0.3,
+        "label": "외곽선 굵기(키 대비)"
+      },
+      "armThickRel": {
+        "value": 0.01758,
+        "tol": 0.3,
+        "label": "팔 선 굵기"
+      },
+      "furColor": {
+        "value": "#e7a86e",
+        "tolDeltaE": 9,
+        "label": "털 색"
+      },
+      "muzzleColor": {
+        "value": "#c88955",
+        "tolDeltaE": 9,
+        "label": "주둥이 색"
+      },
+      "outlineColor": {
+        "value": "#2d1b10",
+        "tolDeltaE": 12,
+        "label": "외곽선 색"
+      },
+      "texture": {
+        "value": 0.291,
+        "tol": 1.5,
+        "label": "채색 질감(색연필 입자)"
+      },
+      "glassesLensAspect": {
+        "value": 1.72,
+        "tol": 0.15,
+        "label": "안경알 가로세로 비율"
+      },
+      "glassesLensWidthRel": {
+        "value": 0.2045,
+        "tol": 0.15,
+        "label": "안경 크기"
+      }
+    },
+    "fixedParts": [
+      "안경(형태·위치 고정)",
+      "Y자 코와 인중선(원본 픽셀 유지)",
+      "귀 위치(원본 픽셀 유지)",
+      "실루엣(원본 픽셀 유지)"
+    ],
+    "asymmetricParts": [],
+    "flipNote": "좌우 반전은 '자동 추정 시점'으로 표시된다."
+  },
+  "measured": {
+    "silhouetteAspect": 0.8813,
+    "heightPx": 1365,
+    "widthPx": 1203,
+    "headBodyRatio": 0.581,
+    "headToBody": "약 1.7등신",
+    "eyeSpacingRel": 0.2784,
+    "eyeYRel": 0.2143,
+    "eyeLenRel": 0.0931,
+    "eyeTiltDeg": -4.0,
+    "eyeHeightDiffRel": 0.0183,
+    "muzzleWidthRel": 0.3159,
+    "muzzleCenterRel": [
+      0.7581,
+      0.3927
+    ],
+    "noseMouthHeightRel": 0.1414,
+    "lineWidthPx": 28.0,
+    "lineWidthRel": 0.02051,
+    "lineWidthCV": 0.175,
+    "furColor": "#e7a86e",
+    "muzzleColor": "#c88955",
+    "outlineColor": "#2d1b10",
+    "texture": 0.291,
+    "saturation": {
+      "s_mean": 0.5139787793159485,
+      "s_p90": 0.5647059082984924,
+      "v_mean": 0.8930001854896545
+    },
+    "armThickRel": 0.01758,
+    "glasses": {
+      "lensAspect": [
+        1.72,
+        1.781
+      ],
+      "lensWidthRel": [
+        0.2045,
+        0.1687
+      ],
+      "lensYRel": 0.226,
+      "lensColor": "#f5dec4",
+      "shape": "둥근 모서리의 가로로 긴 사각 뿔테, 굵은 테(외곽선과 같은 색·굵기)"
+    }
+  },
+  "rig": {
+    "asset": "husband_stand",
+    "eyes": {
+      "L": {
+        "c": [
+          600,
+          314
+        ],
+        "len": 120,
+        "ang": -6
+      },
+      "R": {
+        "c": [
+          934,
+          289
+        ],
+        "len": 104,
+        "ang": -2
+      }
+    },
+    "eyeThick": 23,
+    "lens": {
+      "L": [
+        468,
+        246,
+        714,
+        389
+      ],
+      "R": [
+        843,
+        232,
+        1046,
+        346
+      ]
+    },
+    "brow": {
+      "L": [
+        590,
+        205
+      ],
+      "R": [
+        940,
+        188
+      ]
+    },
+    "mouth": {
+      "anchor": [
+        946,
+        650
+      ],
+      "w": 86,
+      "h": 34
+    },
+    "nose": {
+      "tipL": [
+        871,
+        439
+      ],
+      "tipR": [
+        975,
+        432
+      ],
+      "junction": [
+        932,
+        457
+      ]
+    },
+    "muzzle": {
+      "c": [
+        921,
+        545
+      ],
+      "r": [
+        190,
+        185
+      ]
+    },
+    "cheek": {
+      "L": [
+        520,
+        500
+      ],
+      "R": [
+        1085,
+        430
+      ]
+    },
+    "foreheadMark": [
+      700,
+      150
+    ],
+    "sweat": [
+      1010,
+      150
+    ],
+    "arms": {
+      "L": {
+        "shoulder": [
+          318,
+          880
+        ],
+        "orig": [
+          [
+            221,
+            894
+          ],
+          [
+            321,
+            994
+          ],
+          [
+            413,
+            876
+          ]
+        ]
+      },
+      "R": {
+        "shoulder": [
+          1030,
+          880
+        ],
+        "orig": [
+          [
+            984,
+            887
+          ],
+          [
+            1057,
+            987
+          ],
+          [
+            1100,
+            994
+          ]
+        ]
+      }
+    },
+    "armThick": 24,
+    "erase": {
+      "eyes": [
+        [
+          528,
+          292,
+          672,
+          338
+        ],
+        [
+          870,
+          268,
+          998,
+          312
+        ]
+      ],
+      "mouth": [
+        [
+          878,
+          652,
+          1002,
+          708
+        ]
+      ],
+      "arms": [
+        [
+          198,
+          856,
+          444,
+          1012
+        ],
+        [
+          966,
+          866,
+          1074,
+          1004
+        ]
+      ]
+    },
+    "feetY": 1373,
+    "bodyCenter": [
+      640,
+      760
+    ],
+    "headCenter": [
+      700,
+      420
+    ],
+    "armBase": {
+      "L": [
+        250,
+        900
+      ],
+      "R": [
+        960,
+        900
+      ]
+    },
+    "assetSize": [
+      1221,
+      1383
+    ]
+  },
+  "views": {
+    "r45": "master",
+    "l45": "auto_flip",
+    "front": "missing",
+    "left": "missing",
+    "right": "missing",
+    "back": "auto_estimate",
+    "top": "missing"
+  },
+  "createdAt": "2026-12-14T21:57:07"
+}

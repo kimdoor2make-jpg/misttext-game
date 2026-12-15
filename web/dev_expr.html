@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><title>dev: expressions</title>
+<style>body{margin:0;background:#fdf6ed;font-family:sans-serif}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script type="module">
+import { refresh, S, onImageLoad } from './js/store.js';
+import { renderChar, EXPR } from './js/rig.js';
+const q = new URLSearchParams(location.search); const who = q.get('char') || 'husband'; const inten = +(q.get('k') || 70);
+await refresh();
+const ids = Object.keys(EXPR); const cols = 6, cw = 330, chh = 380; const cv = document.getElementById('c'); cv.width = cols * cw; cv.height = Math.ceil(ids.length / cols) * chh;
+const ctx = cv.getContext('2d');
+function draw() {
+  ctx.fillStyle = '#fdf6ed'; ctx.fillRect(0, 0, cv.width, cv.height); let all = true;
+  ids.forEach((id, i) => {
+    const r = renderChar({ char: who, expr: id, intensity: inten, id: 'x' + i }, 300); if (!r.ready) all = false;
+    const x = (i % cols) * cw + cw / 2, y = Math.floor(i / cols) * chh + chh / 2 + 10; const sc = 290 / r.bh;
+    ctx.save(); ctx.translate(x, y); ctx.rotate(r.tilt * Math.PI / 180); ctx.drawImage(r.canvas, -r.ax * sc, -r.ay * sc, r.canvas.width * sc, r.canvas.height * sc); ctx.restore();
+    ctx.fillStyle = '#2c1a0e'; ctx.font = '20px sans-serif'; ctx.fillText(S.catalog.expressions.find(e => e.id === id).label, (i % cols) * cw + 10, Math.floor(i / cols) * chh + 26);
+  });
+  if (all) document.title = 'READY';
+}
+onImageLoad(draw); draw();
+</script>

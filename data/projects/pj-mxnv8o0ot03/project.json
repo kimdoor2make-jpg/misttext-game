@@ -1,0 +1,572 @@
+{
+  "createdAt": "2026-12-14T22:50:21.720Z",
+  "cuts": [
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "sofa_rest",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "저녁을 먹고 둘이 소파에 앉아서 쉬었다.",
+      "duration": 3.1,
+      "id": "c5m0v2jt",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bgtsday9w",
+          "opacity": 0.92,
+          "seed": 44867,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bg86k2a04",
+          "opacity": 0.92,
+          "seed": 30696,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgbkmpy1y",
+          "opacity": 0.92,
+          "seed": 50573,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "def": "sofa_back",
+          "group": "gl7mpvb6",
+          "id": "gl7mpvb6_0_ad4nv",
+          "seed": 51627,
+          "size": 799.8000000000001,
+          "type": "prop",
+          "x": 540,
+          "y": 975.3999999999999
+        },
+        {
+          "char": "husband",
+          "expr": "satisfied",
+          "group": "gl7mpvb6",
+          "h": 398.7189,
+          "id": "gl7mpvb6_1_xua0x",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 75393,
+          "type": "char",
+          "x": 419.1,
+          "y": 915.5405499999999
+        },
+        {
+          "char": "wife",
+          "expr": "smile",
+          "group": "gl7mpvb6",
+          "h": 372.7719,
+          "id": "gl7mpvb6_2_xgkwo",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 72386,
+          "type": "char",
+          "x": 670.2,
+          "y": 928.51405
+        },
+        {
+          "def": "sofa_front",
+          "group": "gl7mpvb6",
+          "id": "gl7mpvb6_3_lnkaj",
+          "seed": 94465,
+          "size": 799.8000000000001,
+          "type": "prop",
+          "x": 540,
+          "y": 975.3999999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nkazitew",
+          "narration": true,
+          "seed": 26216,
+          "shape": "box",
+          "text": "저녁을 먹고 둘이 소파에 앉아서 쉬었다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "computer",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "남편은 노트북을 하고 아내는 옆에서 간식을 먹었다.",
+      "duration": 3.1,
+      "id": "cvq9oh8t",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bgshtgv10",
+          "opacity": 0.92,
+          "seed": 9671,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bguuhjhgw",
+          "opacity": 0.92,
+          "seed": 94428,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bglx3c06q",
+          "opacity": 0.92,
+          "seed": 90377,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "char": "husband",
+          "expr": "neutral",
+          "group": "gmme6p9w",
+          "h": 360.13320000000004,
+          "id": "gmme6p9w_0_phnbp",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 78429,
+          "type": "char",
+          "x": 330.36,
+          "y": 999.9334
+        },
+        {
+          "def": "laptop",
+          "group": "gmme6p9w",
+          "id": "gmme6p9w_1_lgfg2",
+          "seed": 52626,
+          "size": 260.40000000000003,
+          "type": "prop",
+          "x": 395.46000000000004,
+          "y": 1101.88
+        },
+        {
+          "asset": "wife_eating",
+          "flipX": true,
+          "group": "g42p5r6e",
+          "h": 273.42,
+          "id": "g42p5r6e_0_kd0fr",
+          "seed": 81475,
+          "type": "image",
+          "x": 853.2,
+          "y": 915.694
+        },
+        {
+          "asset": "fx_lines_c",
+          "flipX": true,
+          "group": "g42p5r6e",
+          "h": 52.08,
+          "id": "g42p5r6e_1_pz4e2",
+          "seed": 32484,
+          "type": "image",
+          "x": 683.94,
+          "y": 760.756
+        },
+        {
+          "def": "table",
+          "flipX": true,
+          "group": "g42p5r6e",
+          "id": "g42p5r6e_2_ozr36",
+          "seed": 99784,
+          "size": 364.56,
+          "type": "prop",
+          "x": 853.2,
+          "y": 1103.182
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 156,
+          "id": "n186q14n",
+          "narration": true,
+          "seed": 12246,
+          "shape": "box",
+          "text": "남편은 노트북을 하고 아내는 옆에서 간식을 먹었다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "syr7jbse",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 54798,
+          "sfx": true,
+          "sfxKind": "blip",
+          "text": "냠냠",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "lean_on",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "아내가 졸려서 남편한테 기대어 잠들었다.",
+      "duration": 3.1,
+      "id": "cwp8f0b3",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bgglwrcmk",
+          "opacity": 0.92,
+          "seed": 12985,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bg89hs8wo",
+          "opacity": 0.92,
+          "seed": 21078,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bg31y72wj",
+          "opacity": 0.92,
+          "seed": 99589,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gxt5j1so",
+          "id": "gxt5j1so_0_lcyfh",
+          "seed": 6272,
+          "size": 306.90000000000003,
+          "type": "sticker",
+          "x": 409.79999999999995,
+          "y": 1174.4199999999998
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gxt5j1so",
+          "id": "gxt5j1so_1_710lp",
+          "seed": 1601,
+          "size": 306.90000000000003,
+          "type": "sticker",
+          "x": 670.2,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "husband",
+          "expr": "smile",
+          "group": "gxt5j1so",
+          "h": 424.44270000000006,
+          "id": "gxt5j1so_2_w08n0",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 63223,
+          "type": "char",
+          "x": 419.1,
+          "y": 967.7786499999999
+        },
+        {
+          "char": "wife",
+          "expr": "sleepy",
+          "group": "gxt5j1so",
+          "h": 396.8217,
+          "id": "gxt5j1so_3_2xyde",
+          "intensity": 65,
+          "rot": -11,
+          "seed": 9741,
+          "type": "char",
+          "x": 679.5,
+          "y": 981.5891499999999
+        },
+        {
+          "def": "heart_small",
+          "group": "gxt5j1so",
+          "id": "gxt5j1so_4_hardd",
+          "seed": 37737,
+          "size": 74.4,
+          "type": "sticker",
+          "x": 558.6,
+          "y": 677.8
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "n416fpqi",
+          "narration": true,
+          "seed": 76880,
+          "shape": "box",
+          "text": "아내가 졸려서 남편한테 기대어 잠들었다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "s31yondg",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 51193,
+          "sfx": true,
+          "sfxKind": "whoosh",
+          "text": "쿨쿨",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    }
+  ],
+  "format": "1080x1350",
+  "id": "pj-mxnv8o0ot03",
+  "name": "소파에서 함께 쉬기 · 컴퓨터 사용 · 간식 먹기",
+  "reels": {
+    "audio": {
+      "autoSfx": true,
+      "bgm": {
+        "kind": "warm",
+        "volume": 0.55
+      },
+      "enabled": true
+    },
+    "fps": 24,
+    "hideNarration": true,
+    "intro": 1,
+    "outro": 0.8,
+    "showCaption": true,
+    "showTitle": true,
+    "title": "소파에서 함께 쉬기 · 컴퓨터 사용 · 간식 먹기",
+    "transition": "fade",
+    "zoom": 0.04
+  },
+  "story": {
+    "characters": [
+      "husband",
+      "wife"
+    ],
+    "disclaimer": "표정·행동·배경은 문장 속 단어에서 추정한 초안입니다. 직접 쓰지 않은 대사는 '추정'으로 표시되며 확정되지 않습니다.",
+    "mood": "잔잔한 일상",
+    "scenes": [
+      {
+        "background": "living",
+        "backgroundLabel": "거실",
+        "caption": "저녁을 먹고 둘이 소파에 앉아서 쉬었다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 1,
+        "interaction": "sofa_rest",
+        "interactionLabel": "소파에서 함께 쉬기",
+        "lead": null,
+        "night": false,
+        "props": [
+          "sofa"
+        ],
+        "sfx": [],
+        "situation": "저녁을 먹고 둘이 소파에 앉아서 쉬었다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "남편은 노트북을 하고 아내는 옆에서 간식을 먹었다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "computer",
+            "poseInferred": false,
+            "poseLabel": "컴퓨터 사용하기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "snack",
+            "poseInferred": false,
+            "poseLabel": "간식 먹기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 2,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [
+          "cookie",
+          "laptop"
+        ],
+        "sfx": [
+          "냠냠"
+        ],
+        "situation": "남편은 노트북을 하고 아내는 옆에서 간식을 먹었다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "아내가 졸려서 남편한테 기대어 잠들었다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "sleepy",
+            "exprInferred": true,
+            "exprLabel": "졸림",
+            "pose": "lean",
+            "poseInferred": false,
+            "poseLabel": "기대기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 3,
+        "interaction": "lean_on",
+        "interactionLabel": "기대기(둘이)",
+        "lead": "wife",
+        "night": false,
+        "props": [],
+        "sfx": [
+          "쿨쿨"
+        ],
+        "situation": "아내가 졸려서 남편한테 기대어 잠들었다."
+      }
+    ],
+    "source": "저녁을 먹고 둘이 소파에 앉아서 쉬었다. 남편은 노트북을 하고 아내는 옆에서 간식을 먹었다. 아내가 졸려서 남편한테 기대어 잠들었다.",
+    "title": "소파에서 함께 쉬기 · 컴퓨터 사용 · 간식 먹기",
+    "titleNote": "자동 제안 — 자유롭게 바꾸세요"
+  },
+  "updatedAt": "2026-12-14T22:55:32"
+}

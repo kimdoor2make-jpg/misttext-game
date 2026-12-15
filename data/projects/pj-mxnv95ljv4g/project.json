@@ -1,0 +1,629 @@
+{
+  "createdAt": "2026-12-14T22:50:44.503Z",
+  "cuts": [
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "밤이 되어서 둘 다 졸렸다.",
+      "duration": 3.1,
+      "id": "cmy7hzig",
+      "night": true,
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window_night",
+          "group": "bg",
+          "id": "bgdy3n60e",
+          "opacity": 0.92,
+          "seed": 98973,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bg4psw9ai",
+          "opacity": 0.92,
+          "seed": 58553,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bg3hll5vt",
+          "opacity": 0.92,
+          "seed": 57618,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gkg0nto5",
+          "id": "gkg0nto5_0_gjh9g",
+          "seed": 84937,
+          "size": 303.92400000000004,
+          "type": "sticker",
+          "x": 313.2,
+          "y": 1175.2012
+        },
+        {
+          "char": "husband",
+          "expr": "sleepy",
+          "group": "gkg0nto5",
+          "h": 442.44936000000007,
+          "id": "gkg0nto5_1_yszqv",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 58580,
+          "type": "char",
+          "x": 313.2,
+          "y": 958.77532
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "flipX": true,
+          "group": "gc45i7zz",
+          "id": "gc45i7zz_0_k9ggn",
+          "seed": 75108,
+          "size": 303.92400000000004,
+          "type": "sticker",
+          "x": 777.6,
+          "y": 1175.2012
+        },
+        {
+          "char": "wife",
+          "expr": "sleepy",
+          "flipX": true,
+          "group": "gc45i7zz",
+          "h": 413.65656000000007,
+          "id": "gc45i7zz_1_oax1h",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 26270,
+          "type": "char",
+          "x": 777.6,
+          "y": 973.17172
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nwit5ih1",
+          "narration": true,
+          "seed": 4978,
+          "shape": "box",
+          "text": "밤이 되어서 둘 다 졸렸다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "아내가 하품을 했다.",
+      "duration": 2.9,
+      "id": "c0185ynj",
+      "night": true,
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window_night",
+          "group": "bg",
+          "id": "bg12gdqxc",
+          "opacity": 0.92,
+          "seed": 34748,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgou0cp98",
+          "opacity": 0.92,
+          "seed": 37364,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bg7lgnyct",
+          "opacity": 0.92,
+          "seed": 34100,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gka8bv6y",
+          "id": "gka8bv6y_0_cc82i",
+          "seed": 94820,
+          "size": 353.40000000000003,
+          "type": "sticker",
+          "x": 540,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "wife",
+          "expr": "sleepy",
+          "group": "gka8bv6y",
+          "h": 480.9960000000001,
+          "id": "gka8bv6y_1_gcthb",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 39436,
+          "type": "char",
+          "x": 540,
+          "y": 939.502
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nufz2v0q",
+          "narration": true,
+          "seed": 52887,
+          "shape": "box",
+          "text": "아내가 하품을 했다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "남편이 \"잘 자\"라고 했다.",
+      "duration": 3.1,
+      "id": "cnxzljai",
+      "night": true,
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window_night",
+          "group": "bg",
+          "id": "bgbf7iak6",
+          "opacity": 0.92,
+          "seed": 54132,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgokcimra",
+          "opacity": 0.92,
+          "seed": 13738,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgcdmncdo",
+          "opacity": 0.92,
+          "seed": 53890,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "g5k68qua",
+          "id": "g5k68qua_0_c0n3j",
+          "seed": 49347,
+          "size": 353.40000000000003,
+          "type": "sticker",
+          "x": 540,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "husband",
+          "expr": "neutral",
+          "group": "g5k68qua",
+          "h": 514.4760000000001,
+          "id": "g5k68qua_1_xxx1o",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 32382,
+          "type": "char",
+          "x": 540,
+          "y": 922.762
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nn46wymd",
+          "narration": true,
+          "seed": 30514,
+          "shape": "box",
+          "text": "남편이 \"잘 자\"라고 했다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "fontSize": 50,
+          "h": 180,
+          "id": "bqlvnh21",
+          "seed": 99993,
+          "shape": "round",
+          "tail": {
+            "x": 46,
+            "y": 152
+          },
+          "text": "잘 자",
+          "type": "bubble",
+          "w": 300,
+          "x": 500,
+          "y": 425.5239999999999
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "bedroom",
+      "caption": "둘이 이불을 덮고 같이 잠들었다.",
+      "duration": 3.1,
+      "id": "chfwau9w",
+      "night": true,
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window_night",
+          "group": "bg",
+          "id": "bgu0gwea4",
+          "opacity": 0.92,
+          "seed": 31937,
+          "size": 240,
+          "type": "prop",
+          "x": 200,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "moon",
+          "group": "bg",
+          "id": "bgywxlb05",
+          "opacity": 0.92,
+          "seed": 59127,
+          "size": 100,
+          "type": "prop",
+          "x": 910,
+          "y": 360
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgts2nfwg",
+          "opacity": 0.92,
+          "seed": 7893,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "bgItem": true,
+          "def": "lamp",
+          "group": "bg",
+          "id": "bgusm9wog",
+          "opacity": 0.92,
+          "seed": 5291,
+          "size": 110,
+          "type": "prop",
+          "x": 990,
+          "y": 1030
+        },
+        {
+          "asset": "couple_sleeping",
+          "group": "g66jvk74",
+          "h": 316.2,
+          "id": "g66jvk74_0_k34n6",
+          "seed": 65642,
+          "type": "image",
+          "x": 540,
+          "y": 1021.8999999999999
+        },
+        {
+          "anim": {
+            "at": 0.4,
+            "in": "pop",
+            "motion": "float"
+          },
+          "asset": "fx_zzz",
+          "group": "g66jvk74",
+          "h": 111.60000000000001,
+          "id": "g66jvk74_1_n63j6",
+          "seed": 43102,
+          "type": "image",
+          "x": 307.5,
+          "y": 780.0999999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "ntcu49b2",
+          "narration": true,
+          "seed": 80496,
+          "shape": "box",
+          "text": "둘이 이불을 덮고 같이 잠들었다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "s1pronq6",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 66489,
+          "sfx": true,
+          "sfxKind": "whoosh",
+          "text": "쿨쿨",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 473.19999999999993
+        }
+      ]
+    }
+  ],
+  "format": "1080x1350",
+  "id": "pj-mxnv95ljv4g",
+  "name": "함께 잠자기",
+  "reels": {
+    "audio": {
+      "autoSfx": true,
+      "bgm": {
+        "kind": "warm",
+        "volume": 0.55
+      },
+      "enabled": true
+    },
+    "fps": 24,
+    "hideNarration": true,
+    "intro": 1,
+    "outro": 0.8,
+    "showCaption": true,
+    "showTitle": true,
+    "title": "함께 잠자기",
+    "transition": "fade",
+    "zoom": 0.04
+  },
+  "story": {
+    "characters": [
+      "husband",
+      "wife"
+    ],
+    "disclaimer": "표정·행동·배경은 문장 속 단어에서 추정한 초안입니다. 직접 쓰지 않은 대사는 '추정'으로 표시되며 확정되지 않습니다.",
+    "mood": "잔잔한 일상",
+    "scenes": [
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "밤이 되어서 둘 다 졸렸다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "sleepy",
+            "exprInferred": true,
+            "exprLabel": "졸림",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "sleepy",
+            "exprInferred": true,
+            "exprLabel": "졸림",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 1,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": true,
+        "props": [],
+        "sfx": [],
+        "situation": "밤이 되어서 둘 다 졸렸다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "아내가 하품을 했다.",
+        "characters": [
+          {
+            "char": "wife",
+            "expr": "sleepy",
+            "exprInferred": true,
+            "exprLabel": "졸림",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 2.9,
+        "index": 2,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": true,
+        "props": [],
+        "sfx": [],
+        "situation": "아내가 하품을 했다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "남편이 \"잘 자\"라고 했다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [
+          {
+            "confirmed": true,
+            "source": "직접 인용",
+            "speaker": "husband",
+            "text": "잘 자"
+          }
+        ],
+        "duration": 3.1,
+        "index": 3,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": true,
+        "props": [],
+        "sfx": [],
+        "situation": "남편이 \"잘 자\"라고 했다."
+      },
+      {
+        "background": "bedroom",
+        "backgroundLabel": "침실",
+        "caption": "둘이 이불을 덮고 같이 잠들었다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "sleepy",
+            "exprInferred": true,
+            "exprLabel": "졸림",
+            "pose": "sleep",
+            "poseInferred": false,
+            "poseLabel": "잠자기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "sleepy",
+            "exprInferred": true,
+            "exprLabel": "졸림",
+            "pose": "sleep",
+            "poseInferred": false,
+            "poseLabel": "잠자기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 4,
+        "interaction": "sleep_together",
+        "interactionLabel": "함께 잠자기",
+        "lead": "husband",
+        "night": true,
+        "props": [
+          "blanket"
+        ],
+        "sfx": [
+          "쿨쿨"
+        ],
+        "situation": "둘이 이불을 덮고 같이 잠들었다."
+      }
+    ],
+    "source": "밤이 되어서 둘 다 졸렸다. 아내가 하품을 했다. 남편이 \"잘 자\"라고 했다. 둘이 이불을 덮고 같이 잠들었다.",
+    "title": "함께 잠자기",
+    "titleNote": "자동 제안 — 자유롭게 바꾸세요"
+  },
+  "updatedAt": "2026-12-14T22:57:42"
+}

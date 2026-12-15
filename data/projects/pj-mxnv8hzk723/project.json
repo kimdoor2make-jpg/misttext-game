@@ -1,0 +1,674 @@
+{
+  "createdAt": "2026-12-14T22:50:13.904Z",
+  "cuts": [
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "entrance",
+      "caption": "남편이 늦게 퇴근해서 집에 왔다.",
+      "duration": 2.9,
+      "id": "cwvmd3dr",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgb8340rh",
+          "opacity": 0.92,
+          "seed": 95571,
+          "size": 120,
+          "type": "prop",
+          "x": 880,
+          "y": 390
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bg5drxg5c",
+          "opacity": 0.92,
+          "seed": 4638,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "def": "door",
+          "group": "g0908ys9",
+          "id": "g0908ys9_0_az7bt",
+          "seed": 58210,
+          "size": 297.6,
+          "type": "prop",
+          "x": 270.3,
+          "y": 910.3
+        },
+        {
+          "anim": {
+            "motion": "walk"
+          },
+          "asset": "husband_goingout",
+          "group": "g0908ys9",
+          "h": 437.1,
+          "id": "g0908ys9_1_amdv5",
+          "seed": 7568,
+          "type": "image",
+          "x": 614.4,
+          "y": 961.4499999999999
+        },
+        {
+          "asset": "fx_lines_f",
+          "group": "g0908ys9",
+          "h": 65.10000000000001,
+          "id": "g0908ys9_2_fpgjg",
+          "seed": 56998,
+          "type": "image",
+          "x": 800.4000000000001,
+          "y": 752.1999999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "na5xcnxb",
+          "narration": true,
+          "seed": 1458,
+          "shape": "box",
+          "text": "남편이 늦게 퇴근해서 집에 왔다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "soled2xb",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 54128,
+          "sfx": true,
+          "sfxKind": "thud",
+          "text": "철컥",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "entrance",
+      "caption": "아내가 현관에서 반갑게 맞아 줬다.",
+      "duration": 3.1,
+      "id": "cas21miq",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgn6da8ub",
+          "opacity": 0.92,
+          "seed": 41480,
+          "size": 120,
+          "type": "prop",
+          "x": 880,
+          "y": 390
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bg0af3lvl",
+          "opacity": 0.92,
+          "seed": 76496,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "bgItem": true,
+          "def": "door",
+          "group": "bg",
+          "id": "bgjx9gkbj",
+          "opacity": 0.92,
+          "seed": 90441,
+          "size": 290,
+          "type": "prop",
+          "x": 150,
+          "y": 918
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gcj28rml",
+          "id": "gcj28rml_0_19h37",
+          "seed": 87536,
+          "size": 303.92400000000004,
+          "type": "sticker",
+          "x": 313.2,
+          "y": 1175.2012
+        },
+        {
+          "char": "wife",
+          "expr": "happy",
+          "group": "gcj28rml",
+          "h": 413.65656000000007,
+          "id": "gcj28rml_1_idffk",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 47613,
+          "type": "char",
+          "x": 313.2,
+          "y": 973.17172
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "flipX": true,
+          "group": "gr4p76bx",
+          "id": "gr4p76bx_0_zj128",
+          "seed": 58898,
+          "size": 303.92400000000004,
+          "type": "sticker",
+          "x": 777.6,
+          "y": 1175.2012
+        },
+        {
+          "char": "husband",
+          "expr": "neutral",
+          "flipX": true,
+          "group": "gr4p76bx",
+          "h": 442.44936000000007,
+          "id": "gr4p76bx_1_qutuy",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 99716,
+          "type": "char",
+          "x": 777.6,
+          "y": 958.77532
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nrsemmqo",
+          "narration": true,
+          "seed": 71187,
+          "shape": "box",
+          "text": "아내가 현관에서 반갑게 맞아 줬다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "entrance",
+      "caption": "아내가 \"오늘도 수고했어!\"라고 말했다.",
+      "duration": 3.5,
+      "id": "c193d89l",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgomzr4t8",
+          "opacity": 0.92,
+          "seed": 19538,
+          "size": 120,
+          "type": "prop",
+          "x": 880,
+          "y": 390
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgym9pb9j",
+          "opacity": 0.92,
+          "seed": 11182,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "bgItem": true,
+          "def": "door",
+          "group": "bg",
+          "id": "bgpc0ttmz",
+          "opacity": 0.92,
+          "seed": 18802,
+          "size": 290,
+          "type": "prop",
+          "x": 150,
+          "y": 918
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gvdi7u71",
+          "id": "gvdi7u71_0_95ntj",
+          "seed": 30621,
+          "size": 353.40000000000003,
+          "type": "sticker",
+          "x": 540,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "wife",
+          "expr": "neutral",
+          "group": "gvdi7u71",
+          "h": 480.9960000000001,
+          "id": "gvdi7u71_1_bv7gu",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 15449,
+          "type": "char",
+          "x": 540,
+          "y": 939.502
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nz04zo25",
+          "narration": true,
+          "seed": 35019,
+          "shape": "box",
+          "text": "아내가 \"오늘도 수고했어!\"라고 말했다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "fontSize": 50,
+          "h": 180,
+          "id": "bqm6ge1d",
+          "seed": 51730,
+          "shape": "round",
+          "tail": {
+            "x": 46,
+            "y": 152
+          },
+          "text": "오늘도 수고했어!",
+          "type": "bubble",
+          "w": 456,
+          "x": 500,
+          "y": 459.0039999999999
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "hug",
+            "quality": "approx"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "entrance",
+      "caption": "남편은 기분이 좋아져서 둘이 꼭 안았다.",
+      "duration": 3.1,
+      "id": "c7ft5lat",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgjd41dv4",
+          "opacity": 0.92,
+          "seed": 27483,
+          "size": 120,
+          "type": "prop",
+          "x": 880,
+          "y": 390
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bg10aowhq",
+          "opacity": 0.92,
+          "seed": 38947,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "bgItem": true,
+          "def": "door",
+          "group": "bg",
+          "id": "bga3z08ys",
+          "opacity": 0.92,
+          "seed": 3240,
+          "size": 290,
+          "type": "prop",
+          "x": 150,
+          "y": 918
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gi9s94hb",
+          "id": "gi9s94hb_0_ninu2",
+          "seed": 73568,
+          "size": 520.8000000000001,
+          "type": "sticker",
+          "x": 540,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "wife",
+          "expr": "lovely",
+          "flipX": true,
+          "group": "gi9s94hb",
+          "h": 396.8217,
+          "id": "gi9s94hb_1_s9m88",
+          "intensity": 65,
+          "noFx": true,
+          "rot": 0,
+          "seed": 29522,
+          "type": "char",
+          "x": 642.3,
+          "y": 981.5891499999999
+        },
+        {
+          "arms": {
+            "R": {
+              "ang": 2,
+              "base": "R",
+              "len": 300,
+              "t": "stub"
+            }
+          },
+          "char": "husband",
+          "expr": "lovely",
+          "group": "gi9s94hb",
+          "h": 424.44270000000006,
+          "id": "gi9s94hb_2_rs4ny",
+          "intensity": 65,
+          "noFx": true,
+          "rot": 0,
+          "seed": 63872,
+          "type": "char",
+          "x": 447,
+          "y": 967.7786499999999
+        },
+        {
+          "def": "heart",
+          "group": "gi9s94hb",
+          "id": "gi9s94hb_3_s3mr0",
+          "seed": 61656,
+          "size": 111.60000000000001,
+          "type": "sticker",
+          "x": 540,
+          "y": 640.5999999999999
+        },
+        {
+          "def": "heart_small",
+          "group": "gi9s94hb",
+          "id": "gi9s94hb_4_c63al",
+          "seed": 51669,
+          "size": 65.10000000000001,
+          "type": "sticker",
+          "x": 670.2,
+          "y": 594.0999999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nr7fbnqi",
+          "narration": true,
+          "seed": 36482,
+          "shape": "box",
+          "text": "남편은 기분이 좋아져서 둘이 꼭 안았다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "sw0hh8qx",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 13502,
+          "sfx": true,
+          "sfxKind": "pop",
+          "text": "꼬옥",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    }
+  ],
+  "format": "1080x1350",
+  "id": "pj-mxnv8hzk723",
+  "name": "퇴근 · 포옹",
+  "reels": {
+    "audio": {
+      "autoSfx": true,
+      "bgm": {
+        "kind": "warm",
+        "volume": 0.55
+      },
+      "enabled": true
+    },
+    "fps": 24,
+    "hideNarration": true,
+    "intro": 1,
+    "outro": 0.8,
+    "showCaption": true,
+    "showTitle": true,
+    "title": "퇴근 · 포옹",
+    "transition": "fade",
+    "zoom": 0.04
+  },
+  "story": {
+    "characters": [
+      "husband",
+      "wife"
+    ],
+    "disclaimer": "표정·행동·배경은 문장 속 단어에서 추정한 초안입니다. 직접 쓰지 않은 대사는 '추정'으로 표시되며 확정되지 않습니다.",
+    "mood": "포근하고 다정한 일상",
+    "scenes": [
+      {
+        "background": "entrance",
+        "backgroundLabel": "현관",
+        "caption": "남편이 늦게 퇴근해서 집에 왔다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "come_home",
+            "poseInferred": false,
+            "poseLabel": "퇴근하기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 2.9,
+        "index": 1,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [
+          "철컥"
+        ],
+        "situation": "남편이 늦게 퇴근해서 집에 왔다."
+      },
+      {
+        "background": "entrance",
+        "backgroundLabel": "현관",
+        "caption": "아내가 현관에서 반갑게 맞아 줬다.",
+        "characters": [
+          {
+            "char": "wife",
+            "expr": "happy",
+            "exprInferred": true,
+            "exprLabel": "행복",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          },
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 2,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [
+          "door"
+        ],
+        "sfx": [],
+        "situation": "아내가 현관에서 반갑게 맞아 줬다."
+      },
+      {
+        "background": "entrance",
+        "backgroundInferred": true,
+        "backgroundLabel": "현관",
+        "caption": "아내가 \"오늘도 수고했어!\"라고 말했다.",
+        "characters": [
+          {
+            "char": "wife",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [
+          {
+            "confirmed": true,
+            "source": "직접 인용",
+            "speaker": "wife",
+            "text": "오늘도 수고했어!"
+          }
+        ],
+        "duration": 3.5,
+        "index": 3,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [],
+        "situation": "아내가 \"오늘도 수고했어!\"라고 말했다."
+      },
+      {
+        "background": "entrance",
+        "backgroundInferred": true,
+        "backgroundLabel": "현관",
+        "caption": "남편은 기분이 좋아져서 둘이 꼭 안았다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 4,
+        "interaction": "hug",
+        "interactionLabel": "포옹하기",
+        "lead": "husband",
+        "night": false,
+        "props": [],
+        "sfx": [
+          "꼬옥"
+        ],
+        "situation": "남편은 기분이 좋아져서 둘이 꼭 안았다."
+      }
+    ],
+    "source": "남편이 늦게 퇴근해서 집에 왔다. 아내가 현관에서 반갑게 맞아 줬다. 아내가 \"오늘도 수고했어!\"라고 말했다. 남편은 기분이 좋아져서 둘이 꼭 안았다.",
+    "title": "퇴근 · 포옹",
+    "titleNote": "자동 제안 — 자유롭게 바꾸세요"
+  },
+  "updatedAt": "2026-12-14T22:54:36"
+}

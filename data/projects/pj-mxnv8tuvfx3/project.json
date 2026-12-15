@@ -1,0 +1,717 @@
+{
+  "createdAt": "2026-12-14T22:50:29.287Z",
+  "cuts": [
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "아내가 삐졌다.",
+      "duration": 2.9,
+      "id": "cgqbujhy",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bghk2fupk",
+          "opacity": 0.92,
+          "seed": 13123,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgloezlzz",
+          "opacity": 0.92,
+          "seed": 54872,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bghaw6kjb",
+          "opacity": 0.92,
+          "seed": 68397,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "glkxsg06",
+          "id": "glkxsg06_0_muy1a",
+          "seed": 50674,
+          "size": 353.40000000000003,
+          "type": "sticker",
+          "x": 540,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "wife",
+          "expr": "sulky",
+          "group": "glkxsg06",
+          "h": 480.9960000000001,
+          "id": "glkxsg06_1_wlz8v",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 95687,
+          "type": "char",
+          "x": 540,
+          "y": 939.502
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "ntw7awh2",
+          "narration": true,
+          "seed": 30979,
+          "shape": "box",
+          "text": "아내가 삐졌다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "szn8z3mk",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 18833,
+          "sfx": true,
+          "sfxKind": "blip",
+          "text": "흥!",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "남편은 왜 그런지 몰라서 당황했다.",
+      "duration": 2.9,
+      "id": "cbo16cv2",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bg0kt78v2",
+          "opacity": 0.92,
+          "seed": 34890,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgxbcmdo1",
+          "opacity": 0.92,
+          "seed": 39732,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgb0xgzxj",
+          "opacity": 0.92,
+          "seed": 30843,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "g13y0fdc",
+          "id": "g13y0fdc_0_seatb",
+          "seed": 8391,
+          "size": 353.40000000000003,
+          "type": "sticker",
+          "x": 540,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "husband",
+          "expr": "flustered",
+          "group": "g13y0fdc",
+          "h": 514.4760000000001,
+          "id": "g13y0fdc_1_45333",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 29511,
+          "type": "char",
+          "x": 540,
+          "y": 922.762
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "n0uu9dit",
+          "narration": true,
+          "seed": 24957,
+          "shape": "box",
+          "text": "남편은 왜 그런지 몰라서 당황했다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "soothe",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "남편이 \"미안해, 내가 잘못했어\"라고 하면서 달래 줬다.",
+      "duration": 3.9,
+      "id": "cu90xwaf",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bgz7p854s",
+          "opacity": 0.92,
+          "seed": 84233,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgjdg2is5",
+          "opacity": 0.92,
+          "seed": 82352,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgfjqjzm0",
+          "opacity": 0.92,
+          "seed": 93568,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gsau7nfk",
+          "id": "gsau7nfk_0_r4t2m",
+          "seed": 73204,
+          "size": 306.90000000000003,
+          "type": "sticker",
+          "x": 381.9,
+          "y": 1174.4199999999998
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gsau7nfk",
+          "id": "gsau7nfk_1_jlaug",
+          "seed": 15869,
+          "size": 306.90000000000003,
+          "type": "sticker",
+          "x": 716.7,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "wife",
+          "expr": "sulky",
+          "group": "gsau7nfk",
+          "h": 396.8217,
+          "id": "gsau7nfk_2_sg1jm",
+          "intensity": 75,
+          "rot": 0,
+          "seed": 22817,
+          "type": "char",
+          "x": 716.7,
+          "y": 981.5891499999999
+        },
+        {
+          "arms": {
+            "R": {
+              "ang": -10,
+              "base": "R",
+              "len": 360,
+              "t": "stub"
+            }
+          },
+          "char": "husband",
+          "expr": "flustered",
+          "group": "gsau7nfk",
+          "h": 424.44270000000006,
+          "id": "gsau7nfk_3_n3an9",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 3177,
+          "type": "char",
+          "x": 381.9,
+          "y": 967.7786499999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 156,
+          "id": "n3iu12xc",
+          "narration": true,
+          "seed": 3246,
+          "shape": "box",
+          "text": "남편이 \"미안해, 내가 잘못했어\"라고 하면서 달래 줬다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "fontSize": 50,
+          "h": 180,
+          "id": "ba5ywo66",
+          "seed": 76928,
+          "shape": "round",
+          "tail": {
+            "x": 46,
+            "y": 152
+          },
+          "text": "미안해, 내가 잘못했어",
+          "type": "bubble",
+          "w": 558,
+          "x": 341.9,
+          "y": 515.5572999999998
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "sbo4xa1u",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 28954,
+          "sfx": true,
+          "sfxKind": "pop",
+          "text": "토닥토닥",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "hold_hands",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "아내가 웃으면서 풀렸고 둘이 손을 잡았다.",
+      "duration": 3.1,
+      "id": "cnrmlkmf",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bg6i5se9n",
+          "opacity": 0.92,
+          "seed": 81301,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgoghthfz",
+          "opacity": 0.92,
+          "seed": 14064,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bg67flqe5",
+          "opacity": 0.92,
+          "seed": 70440,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "g2sab8qq",
+          "id": "g2sab8qq_0_0ubl5",
+          "seed": 11152,
+          "size": 306.90000000000003,
+          "type": "sticker",
+          "x": 381.9,
+          "y": 1174.4199999999998
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "g2sab8qq",
+          "id": "g2sab8qq_1_pczk8",
+          "seed": 13193,
+          "size": 306.90000000000003,
+          "type": "sticker",
+          "x": 716.7,
+          "y": 1174.4199999999998
+        },
+        {
+          "arms": {
+            "R": {
+              "ang": 4,
+              "base": "R",
+              "len": 360,
+              "t": "stub"
+            }
+          },
+          "char": "husband",
+          "expr": "smile",
+          "group": "g2sab8qq",
+          "h": 424.44270000000006,
+          "id": "g2sab8qq_2_2c71s",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 52918,
+          "type": "char",
+          "x": 381.9,
+          "y": 967.7786499999999
+        },
+        {
+          "arms": {
+            "L": {
+              "ang": 176,
+              "base": "L",
+              "len": 330,
+              "t": "stub"
+            }
+          },
+          "char": "wife",
+          "expr": "smile",
+          "group": "g2sab8qq",
+          "h": 396.8217,
+          "id": "g2sab8qq_3_onhhc",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 31183,
+          "type": "char",
+          "x": 716.7,
+          "y": 981.5891499999999
+        },
+        {
+          "def": "heart_small",
+          "group": "g2sab8qq",
+          "id": "g2sab8qq_4_e7snd",
+          "seed": 36395,
+          "size": 83.7,
+          "type": "sticker",
+          "x": 549.3,
+          "y": 714.9999999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nu4oiwoo",
+          "narration": true,
+          "seed": 78951,
+          "shape": "box",
+          "text": "아내가 웃으면서 풀렸고 둘이 손을 잡았다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "sulc6qx1",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 89198,
+          "sfx": true,
+          "sfxKind": "ding",
+          "text": "하하",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    }
+  ],
+  "format": "1080x1350",
+  "id": "pj-mxnv8tuvfx3",
+  "name": "삐진 상대 달래기 · 손잡기",
+  "reels": {
+    "audio": {
+      "autoSfx": true,
+      "bgm": {
+        "kind": "warm",
+        "volume": 0.55
+      },
+      "enabled": true
+    },
+    "fps": 24,
+    "hideNarration": true,
+    "intro": 1,
+    "outro": 0.8,
+    "showCaption": true,
+    "showTitle": true,
+    "title": "삐진 상대 달래기 · 손잡기",
+    "transition": "fade",
+    "zoom": 0.04
+  },
+  "story": {
+    "characters": [
+      "husband",
+      "wife"
+    ],
+    "disclaimer": "표정·행동·배경은 문장 속 단어에서 추정한 초안입니다. 직접 쓰지 않은 대사는 '추정'으로 표시되며 확정되지 않습니다.",
+    "mood": "티격태격하다 따뜻하게 화해하는 일상",
+    "scenes": [
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "아내가 삐졌다.",
+        "characters": [
+          {
+            "char": "wife",
+            "expr": "sulky",
+            "exprInferred": true,
+            "exprLabel": "삐짐",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 2.9,
+        "index": 1,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [
+          "흥!"
+        ],
+        "situation": "아내가 삐졌다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "남편은 왜 그런지 몰라서 당황했다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "flustered",
+            "exprInferred": true,
+            "exprLabel": "당황",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 2.9,
+        "index": 2,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [],
+        "situation": "남편은 왜 그런지 몰라서 당황했다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "남편이 \"미안해, 내가 잘못했어\"라고 하면서 달래 줬다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "flustered",
+            "exprInferred": true,
+            "exprLabel": "당황",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "sulky",
+            "exprInferred": true,
+            "exprLabel": "삐짐",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [
+          {
+            "confirmed": true,
+            "source": "직접 인용",
+            "speaker": "husband",
+            "text": "미안해, 내가 잘못했어"
+          }
+        ],
+        "duration": 3.9,
+        "index": 3,
+        "interaction": "soothe",
+        "interactionLabel": "삐진 상대 달래기",
+        "lead": "husband",
+        "night": false,
+        "props": [],
+        "sfx": [
+          "토닥토닥"
+        ],
+        "situation": "남편이 \"미안해, 내가 잘못했어\"라고 하면서 달래 줬다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "아내가 웃으면서 풀렸고 둘이 손을 잡았다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "smile",
+            "exprInferred": true,
+            "exprLabel": "미소",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "smile",
+            "exprInferred": true,
+            "exprLabel": "미소",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 4,
+        "interaction": "hold_hands",
+        "interactionLabel": "손잡기",
+        "lead": "wife",
+        "night": false,
+        "props": [],
+        "sfx": [
+          "하하"
+        ],
+        "situation": "아내가 웃으면서 풀렸고 둘이 손을 잡았다."
+      }
+    ],
+    "source": "아내가 삐졌다. 남편은 왜 그런지 몰라서 당황했다. 남편이 \"미안해, 내가 잘못했어\"라고 하면서 달래 줬다. 아내가 웃으면서 풀렸고 둘이 손을 잡았다.",
+    "title": "삐진 상대 달래기 · 손잡기",
+    "titleNote": "자동 제안 — 자유롭게 바꾸세요"
+  },
+  "updatedAt": "2026-12-14T22:56:10"
+}

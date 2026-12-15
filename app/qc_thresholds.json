@@ -1,0 +1,11 @@
+{
+  "_comment": "검수 기준. 점수를 올리려고 자동으로 완화하지 않는다(코드는 이 파일을 읽기만 한다). 바꾸려면 사용자가 직접 수정.",
+  "paletteDeltaE": 14, "palettePass": 0.85, "paletteWarn": 0.70,
+  "outlineDeltaEPass": 12, "outlineDeltaEWarn": 20,
+  "lineCVMin": 0.06, "lineCVMax": 0.55,
+  "textureMin": 0.08, "textureMax": 2.6,
+  "satMeanTol": 0.15, "satP90Max": 0.82,
+  "gradientMax": 4.5,
+  "furDeltaEPass": 9, "furDeltaEWarn": 15,
+  "strayAreaRatio": 0.003, "protrusionDepthRel": 0.06, "protrusionTol": 2
+}

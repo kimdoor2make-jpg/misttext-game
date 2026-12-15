@@ -1,0 +1,774 @@
+{
+ "expressions": [
+  {
+   "id": "neutral",
+   "label": "평상시",
+   "group": "calm"
+  },
+  {
+   "id": "smile",
+   "label": "미소",
+   "group": "joy"
+  },
+  {
+   "id": "grin",
+   "label": "활짝 웃음",
+   "group": "joy"
+  },
+  {
+   "id": "laugh",
+   "label": "폭소",
+   "group": "joy"
+  },
+  {
+   "id": "happy",
+   "label": "행복",
+   "group": "joy"
+  },
+  {
+   "id": "flutter",
+   "label": "설렘",
+   "group": "love"
+  },
+  {
+   "id": "moved",
+   "label": "감동",
+   "group": "love"
+  },
+  {
+   "id": "lovely",
+   "label": "사랑스러움",
+   "group": "love"
+  },
+  {
+   "id": "shy",
+   "label": "부끄러움",
+   "group": "love"
+  },
+  {
+   "id": "flustered",
+   "label": "당황",
+   "group": "surprise"
+  },
+  {
+   "id": "surprised",
+   "label": "놀람",
+   "group": "surprise"
+  },
+  {
+   "id": "absurd",
+   "label": "황당함",
+   "group": "surprise"
+  },
+  {
+   "id": "dumbfounded",
+   "label": "어이없음",
+   "group": "surprise"
+  },
+  {
+   "id": "suspicious",
+   "label": "의심",
+   "group": "negative"
+  },
+  {
+   "id": "wronged",
+   "label": "억울함",
+   "group": "negative"
+  },
+  {
+   "id": "sulky",
+   "label": "삐짐",
+   "group": "negative"
+  },
+  {
+   "id": "jealous",
+   "label": "질투",
+   "group": "negative"
+  },
+  {
+   "id": "annoyed",
+   "label": "짜증",
+   "group": "negative"
+  },
+  {
+   "id": "angry",
+   "label": "화남",
+   "group": "negative"
+  },
+  {
+   "id": "sad",
+   "label": "슬픔",
+   "group": "sad"
+  },
+  {
+   "id": "teary",
+   "label": "울먹임",
+   "group": "sad"
+  },
+  {
+   "id": "crying",
+   "label": "오열",
+   "group": "sad"
+  },
+  {
+   "id": "tired",
+   "label": "피곤함",
+   "group": "low"
+  },
+  {
+   "id": "sleepy",
+   "label": "졸림",
+   "group": "low"
+  },
+  {
+   "id": "listless",
+   "label": "무기력",
+   "group": "low"
+  },
+  {
+   "id": "hungry",
+   "label": "배고픔",
+   "group": "low"
+  },
+  {
+   "id": "satisfied",
+   "label": "만족",
+   "group": "joy"
+  },
+  {
+   "id": "playful",
+   "label": "장난스러움",
+   "group": "joy"
+  },
+  {
+   "id": "nervous",
+   "label": "긴장",
+   "group": "surprise"
+  },
+  {
+   "id": "blank",
+   "label": "무표정",
+   "group": "calm"
+  }
+ ],
+ "poses": [
+  {
+   "id": "stand",
+   "label": "서 있기",
+   "kind": "basic",
+   "impl": "master",
+   "master": {
+    "husband": "husband_stand",
+    "wife": "wife_stand"
+   },
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "sit",
+   "label": "앉기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": "몸을 살짝 눌러 앉은 실루엣으로 표현(근사)"
+  },
+  {
+   "id": "walk",
+   "label": "걷기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {
+    "husband": "husband_goingout",
+    "wife": "wife_goingout"
+   },
+   "props": [],
+   "bg": "",
+   "note": "외출 차림 마스터 에셋 또는 기울임+먼지 조합"
+  },
+  {
+   "id": "run",
+   "label": "뛰기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "lie",
+   "label": "눕기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": "서 있는 원본을 눕혀 배치"
+  },
+  {
+   "id": "prone",
+   "label": "엎드리기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": "근사 표현 — 완성형 에셋 권장"
+  },
+  {
+   "id": "lean",
+   "label": "기대기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "curl",
+   "label": "웅크리기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": "근사 표현 — 완성형 에셋 권장"
+  },
+  {
+   "id": "stretch",
+   "label": "기지개 켜기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "turn_head",
+   "label": "고개 돌리기",
+   "kind": "basic",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": "몸 전체 좌우 반전으로 근사"
+  },
+  {
+   "id": "eat",
+   "label": "밥 먹기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "bowl",
+    "chopsticks"
+   ],
+   "bg": "dining",
+   "note": ""
+  },
+  {
+   "id": "coffee",
+   "label": "커피 마시기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {
+    "husband": "husband_coffee"
+   },
+   "props": [
+    "mug"
+   ],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "cook",
+   "label": "요리하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "pot",
+    "ladle"
+   ],
+   "bg": "kitchen",
+   "note": ""
+  },
+  {
+   "id": "dishes",
+   "label": "설거지하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "sink",
+    "plate"
+   ],
+   "bg": "kitchen",
+   "note": ""
+  },
+  {
+   "id": "clean",
+   "label": "청소하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "broom"
+   ],
+   "bg": "living",
+   "note": ""
+  },
+  {
+   "id": "laundry",
+   "label": "빨래하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "basket"
+   ],
+   "bg": "living",
+   "note": ""
+  },
+  {
+   "id": "phone",
+   "label": "스마트폰 보기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "phone"
+   ],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "computer",
+   "label": "컴퓨터 사용하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "laptop"
+   ],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "commute",
+   "label": "출근하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {
+    "husband": "husband_goingout",
+    "wife": "wife_goingout"
+   },
+   "props": [],
+   "bg": "entrance",
+   "note": ""
+  },
+  {
+   "id": "come_home",
+   "label": "퇴근하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {
+    "husband": "husband_goingout",
+    "wife": "wife_goingout"
+   },
+   "props": [
+    "door"
+   ],
+   "bg": "entrance",
+   "note": ""
+  },
+  {
+   "id": "drive",
+   "label": "운전하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "car"
+   ],
+   "bg": "outdoor",
+   "note": ""
+  },
+  {
+   "id": "shopping",
+   "label": "쇼핑하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {
+    "wife": "wife_goingout"
+   },
+   "props": [
+    "shopping_bag"
+   ],
+   "bg": "outdoor",
+   "note": ""
+  },
+  {
+   "id": "tv",
+   "label": "TV 보기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "tv",
+    "sofa"
+   ],
+   "bg": "living",
+   "note": ""
+  },
+  {
+   "id": "game",
+   "label": "게임하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "gamepad"
+   ],
+   "bg": "living",
+   "note": ""
+  },
+  {
+   "id": "sleep",
+   "label": "잠자기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "pillow",
+    "blanket"
+   ],
+   "bg": "bedroom",
+   "note": ""
+  },
+  {
+   "id": "blanket",
+   "label": "이불 덮기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "pillow",
+    "blanket"
+   ],
+   "bg": "bedroom",
+   "note": ""
+  },
+  {
+   "id": "stroll",
+   "label": "산책하기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {
+    "husband": "husband_goingout",
+    "wife": "wife_goingout"
+   },
+   "props": [],
+   "bg": "outdoor",
+   "note": ""
+  },
+  {
+   "id": "snack",
+   "label": "간식 먹기",
+   "kind": "daily",
+   "impl": "compose",
+   "master": {
+    "wife": "wife_eating"
+   },
+   "props": [
+    "cookie"
+   ],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "hold_hands",
+   "label": "손잡기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "hug",
+   "label": "포옹하기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": "두 캐릭터를 겹쳐 배치(근사) — 완성형 에셋 권장"
+  },
+  {
+   "id": "lean_on",
+   "label": "기대기(둘이)",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "walk_together",
+   "label": "함께 걷기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {
+    "couple": [
+     "husband_goingout",
+     "wife_goingout"
+    ]
+   },
+   "props": [],
+   "bg": "outdoor",
+   "note": ""
+  },
+  {
+   "id": "eat_together",
+   "label": "함께 밥 먹기",
+   "kind": "couple",
+   "impl": "master",
+   "master": {
+    "couple": "couple_ramen"
+   },
+   "props": [],
+   "bg": "dining",
+   "note": ""
+  },
+  {
+   "id": "sleep_together",
+   "label": "함께 잠자기",
+   "kind": "couple",
+   "impl": "master",
+   "master": {
+    "couple": "couple_sleeping"
+   },
+   "props": [],
+   "bg": "bedroom",
+   "note": ""
+  },
+  {
+   "id": "look_at",
+   "label": "서로 바라보기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "tease",
+   "label": "장난치기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {
+    "couple": [
+     "wife_teasing",
+     "husband_surprised"
+    ]
+   },
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "soothe",
+   "label": "삐진 상대 달래기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "gift",
+   "label": "선물 주기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "gift"
+   ],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "pat",
+   "label": "머리 쓰다듬기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "sit_side",
+   "label": "옆에 나란히 앉기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {
+    "couple": "couple_laptop"
+   },
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "look_away",
+   "label": "서로 다른 방향 바라보기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [],
+   "bg": "",
+   "note": ""
+  },
+  {
+   "id": "sofa_rest",
+   "label": "소파에서 함께 쉬기",
+   "kind": "couple",
+   "impl": "compose",
+   "master": {},
+   "props": [
+    "sofa"
+   ],
+   "bg": "living",
+   "note": ""
+  }
+ ],
+ "views": [
+  {
+   "id": "front",
+   "label": "정면"
+  },
+  {
+   "id": "left",
+   "label": "왼쪽 측면"
+  },
+  {
+   "id": "right",
+   "label": "오른쪽 측면"
+  },
+  {
+   "id": "back",
+   "label": "후면"
+  },
+  {
+   "id": "l45",
+   "label": "왼쪽 45도"
+  },
+  {
+   "id": "r45",
+   "label": "오른쪽 45도"
+  },
+  {
+   "id": "top",
+   "label": "위에서"
+  }
+ ],
+ "backgrounds": [
+  {
+   "id": "plain",
+   "label": "종이(배경 없음)"
+  },
+  {
+   "id": "living",
+   "label": "거실"
+  },
+  {
+   "id": "entrance",
+   "label": "현관"
+  },
+  {
+   "id": "kitchen",
+   "label": "주방"
+  },
+  {
+   "id": "dining",
+   "label": "식탁"
+  },
+  {
+   "id": "bedroom",
+   "label": "침실"
+  },
+  {
+   "id": "outdoor",
+   "label": "바깥(산책길)"
+  }
+ ],
+ "props": [
+  "sofa",
+  "table",
+  "door",
+  "window",
+  "bed",
+  "pillow",
+  "blanket",
+  "tv",
+  "lamp",
+  "plant",
+  "rug",
+  "clock",
+  "frame",
+  "mug",
+  "bowl",
+  "chopsticks",
+  "plate",
+  "cookie",
+  "snack_bag",
+  "phone",
+  "laptop",
+  "pot",
+  "ladle",
+  "sink",
+  "broom",
+  "basket",
+  "car",
+  "shopping_bag",
+  "gamepad",
+  "gift",
+  "tree",
+  "cloud",
+  "moon",
+  "sun",
+  "floor"
+ ],
+ "stickers": [
+  "heart",
+  "heart_small",
+  "sweat",
+  "sweat_drops",
+  "tear",
+  "anger",
+  "sparkle",
+  "gloom",
+  "puff",
+  "question",
+  "exclaim",
+  "note",
+  "zzz",
+  "shock_lines",
+  "speed_lines",
+  "dust",
+  "blush",
+  "flower",
+  "star",
+  "bubble_dots"
+ ]
+}

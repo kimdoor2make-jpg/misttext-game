@@ -1,0 +1,35 @@
+{
+  "_comment": "첨부 마스터 레퍼런스(sha256 2d9c0915…)의 영역 이름표. 좌표는 마스터 원본 픽셀. 분할 자체는 자동(외곽선 flood fill)이고, 이 파일은 이름·태그만 붙인다. 표정/행동 태그는 자동 해석이므로 라이브러리에서 수정할 수 있다.",
+  "characters": {
+    "husband": {"name": "남편", "nickname": "동동이", "traits": ["안경", "진한 갈색 털"]},
+    "wife": {"name": "아내", "nickname": "여보", "traits": ["분홍 리본", "밝은 살구색 털", "볼터치"]}
+  },
+  "assets": [
+    {"id": "husband_stand", "label": "남편 서 있기", "region": [340, 40, 760, 535], "pick": "largest", "category": "pose", "chars": ["husband"], "pose": ["stand"], "expr": ["neutral"], "view": "r45", "fullBody": true, "upscale": 3},
+    {"id": "wife_stand", "label": "아내 서 있기", "region": [760, 70, 1180, 535], "pick": "largest", "category": "pose", "chars": ["wife"], "pose": ["stand"], "expr": ["neutral", "shy"], "view": "r45", "fullBody": true, "upscale": 3},
+    {"id": "husband_surprised", "label": "남편 놀람 (상반신)", "region": [145, 565, 425, 790], "pick": "largest", "category": "pose", "chars": ["husband"], "pose": ["bust"], "expr": ["surprised"], "view": "r45", "upscale": 3},
+    {"id": "wife_teasing", "label": "아내 메롱 (상반신)", "region": [455, 570, 742, 790], "pick": "largest", "category": "pose", "chars": ["wife"], "pose": ["bust"], "expr": ["playful"], "view": "r45", "upscale": 3},
+    {"id": "husband_coffee", "label": "남편 커피 마시기 (상반신)", "region": [788, 570, 1052, 790], "pick": "largest", "category": "pose", "chars": ["husband"], "pose": ["coffee", "bust"], "expr": ["neutral"], "view": "r45", "upscale": 3},
+    {"id": "wife_eating", "label": "아내 간식 먹기 (상반신)", "region": [1120, 560, 1400, 790], "pick": "largest", "category": "pose", "chars": ["wife"], "pose": ["snack", "eat", "bust"], "expr": ["satisfied"], "view": "r45", "upscale": 3},
+    {"id": "couple_sleeping", "label": "함께 잠자기", "region": [50, 850, 418, 1015], "pick": "largest", "fillDown": true, "category": "pose", "chars": ["husband", "wife"], "pose": ["sleep_together", "sleep", "blanket", "lie"], "expr": ["sleepy"], "view": "r45", "flippable": true, "upscale": 3,
+     "note": "마스터에서 오른쪽 캐릭터에 리본이 보이지 않음(원본 그대로 보존)"},
+    {"id": "couple_laptop", "label": "함께 노트북 보기", "region": [452, 850, 755, 1015], "pick": "largest", "category": "pose", "chars": ["husband", "wife"], "pose": ["computer", "sit_side", "sit"], "expr": ["neutral"], "view": "r45", "upscale": 3},
+    {"id": "couple_ramen", "label": "함께 라면 먹기", "region": [795, 850, 1105, 1012], "pick": "all", "minArea": 400, "category": "pose", "chars": ["husband", "wife"], "pose": ["eat_together", "eat"], "expr": ["neutral"], "view": "r45", "upscale": 3},
+    {"id": "husband_goingout", "label": "남편 외출 (모자·가방)", "region": [1143, 828, 1322, 1008], "pick": "largest", "category": "pose", "chars": ["husband"], "pose": ["commute", "come_home", "walk", "stroll"], "expr": ["neutral"], "view": "r45", "fullBody": true, "upscale": 3},
+    {"id": "wife_goingout", "label": "아내 외출 (가방)", "region": [1322, 856, 1478, 1008], "pick": "largest", "category": "pose", "chars": ["wife"], "pose": ["walk", "stroll", "shopping"], "expr": ["neutral", "shy"], "view": "r45", "fullBody": true, "upscale": 3},
+
+    {"id": "fx_heart", "label": "하트", "region": [1135, 50, 1235, 145], "pick": "largest", "category": "effect", "tags": ["heart", "love"], "upscale": 3},
+    {"id": "fx_lines_a", "label": "감정선 A (진한)", "region": [300, 60, 376, 150], "pick": "all", "category": "effect", "tags": ["lines", "notice"], "upscale": 3},
+    {"id": "fx_lines_b", "label": "감정선 B (놀람)", "region": [138, 543, 212, 602], "pick": "all", "category": "effect", "tags": ["lines", "surprise"], "upscale": 3},
+    {"id": "fx_lines_c", "label": "감정선 C", "region": [1308, 538, 1382, 590], "pick": "all", "category": "effect", "tags": ["lines"], "upscale": 3},
+    {"id": "fx_lines_d", "label": "감정선 D (연한)", "region": [586, 816, 640, 850], "pick": "all", "category": "effect", "tags": ["lines", "soft"], "upscale": 3, "softInk": true},
+    {"id": "fx_lines_e", "label": "감정선 E (연한)", "region": [1010, 822, 1062, 852], "pick": "all", "category": "effect", "tags": ["lines", "soft"], "upscale": 3, "softInk": true},
+    {"id": "fx_lines_f", "label": "감정선 F", "region": [1438, 820, 1486, 860], "pick": "all", "category": "effect", "tags": ["lines"], "upscale": 3},
+    {"id": "fx_steam", "label": "김 (모락모락)", "region": [1050, 640, 1098, 706], "pick": "largest", "category": "effect", "tags": ["steam"], "upscale": 3},
+    {"id": "fx_zzz", "label": "Zzz", "region": [98, 803, 190, 872], "pick": "all", "category": "effect", "tags": ["zzz", "sleep"], "flippable": false, "upscale": 3},
+    {"id": "fx_arrow_a", "label": "화살표 A", "region": [255, 370, 330, 432], "pick": "largest", "category": "effect", "tags": ["arrow"], "upscale": 3},
+    {"id": "fx_arrow_b", "label": "화살표 B", "region": [1190, 370, 1264, 432], "pick": "largest", "category": "effect", "tags": ["arrow"], "upscale": 3},
+    {"id": "label_husband", "label": "이름표: 남편(동동이)", "region": [120, 235, 316, 372], "pick": "all", "includeShadowTone": true, "category": "text", "tags": ["label", "handwriting-sample"], "flippable": false, "upscale": 3},
+    {"id": "label_wife", "label": "이름표: 아내(여보)", "region": [1208, 235, 1392, 372], "pick": "all", "includeShadowTone": true, "category": "text", "tags": ["label", "handwriting-sample"], "flippable": false, "upscale": 3}
+  ]
+}

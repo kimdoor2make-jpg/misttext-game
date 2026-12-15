@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>dev: poses</title>
+<link rel="stylesheet" href="css/fonts.css"><style>body{margin:0;background:#fdf6ed}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script type="module">
+import { refresh, S, onImageLoad } from './js/store.js';
+import { renderCut } from './js/render.js';
+import { buildPose, isCouple } from './js/poses.js';
+const q = new URLSearchParams(location.search); const who = q.get('char') || 'husband'; const kind = q.get('kind') || 'basic,daily'; const compose = q.get('compose') === '1';
+await refresh();
+const poses = S.catalog.poses.filter(p => kind.split(',').includes(p.kind)); const cols = +(q.get('cols') || 5), cw = 440, chh = 440; const cv = document.getElementById('c'); cv.width = cols * cw; cv.height = Math.ceil(poses.length / cols) * chh;
+const ctx = cv.getContext('2d'); const tile = document.createElement('canvas'); tile.width = 1000; tile.height = 1000; const tctx = tile.getContext('2d');
+const built = poses.map(p => buildPose(p.id, { char: who, compose, at: [500, 500], scale: 1, group: p.id }));
+function draw() {
+  let pend = 0;
+  poses.forEach((p, i) => {
+    const b = built[i]; pend += renderCut(tctx, { format: 'x' }, { objects: b.objects, bg: '#fdf6ed' }); 
+    const x = (i % cols) * cw, y = Math.floor(i / cols) * chh; ctx.drawImage(tile, 0, 0, 1080, 1350, x, y, cw * 1.08, chh * 1.35);
+    ctx.fillStyle = '#fdf6ed'; ctx.fillRect(x, y, cw, 34); ctx.fillStyle = b.quality === 'master' ? '#2a7a3a' : b.quality === 'auto' ? '#2c1a0e' : '#b5542a'; ctx.font = '22px sans-serif'; ctx.fillText(`${p.label} [${b.quality}]`, x + 8, y + 24);
+  });
+  if (!pend) document.title = 'READY';
+}
+onImageLoad(draw); draw(); setTimeout(draw, 500);
+</script>

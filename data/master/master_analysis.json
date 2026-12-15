@@ -1,0 +1,301 @@
+{
+  "master": {
+    "sha256": "2d9c09151389214967969cc65f3c759ad5fde9efbaada7e8cecfe75901fd055c",
+    "size": [
+      1536,
+      1024
+    ],
+    "file": "master_2d9c09151389.webp"
+  },
+  "analyzedAt": "2026-12-14T13:58:03",
+  "paperColor": "#fdf6ed",
+  "palette": [
+    {
+      "hex": "#e7a96f",
+      "rgb": [
+        231,
+        169,
+        111
+      ],
+      "ratio": 0.37446666666666667,
+      "lab": [
+        73.71980285644531,
+        16.204008102416992,
+        38.907630920410156
+      ]
+    },
+    {
+      "hex": "#fed3aa",
+      "rgb": [
+        254,
+        211,
+        170
+      ],
+      "ratio": 0.20805,
+      "lab": [
+        87.00067138671875,
+        9.218925476074219,
+        25.771514892578125
+      ]
+    },
+    {
+      "hex": "#fdcc9d",
+      "rgb": [
+        253,
+        204,
+        157
+      ],
+      "ratio": 0.16948333333333335,
+      "lab": [
+        85.03414916992188,
+        11.430464744567871,
+        29.860742568969727
+      ]
+    },
+    {
+      "hex": "#cb8d58",
+      "rgb": [
+        203,
+        141,
+        88
+      ],
+      "ratio": 0.06765,
+      "lab": [
+        63.6171875,
+        18.644412994384766,
+        37.12802505493164
+      ]
+    },
+    {
+      "hex": "#e3ae83",
+      "rgb": [
+        227,
+        174,
+        131
+      ],
+      "ratio": 0.0617,
+      "lab": [
+        74.58538055419922,
+        14.21127986907959,
+        29.78428077697754
+      ]
+    },
+    {
+      "hex": "#fcd8c8",
+      "rgb": [
+        252,
+        216,
+        200
+      ],
+      "ratio": 0.044,
+      "lab": [
+        88.23192596435547,
+        10.763801574707031,
+        11.109871864318848
+      ]
+    },
+    {
+      "hex": "#f9efe3",
+      "rgb": [
+        249,
+        239,
+        227
+      ],
+      "ratio": 0.038516666666666664,
+      "lab": [
+        94.80166625976562,
+        1.3412821292877197,
+        7.130429267883301
+      ]
+    },
+    {
+      "hex": "#d5dde5",
+      "rgb": [
+        213,
+        221,
+        229
+      ],
+      "ratio": 0.01718333333333333,
+      "lab": [
+        84.87260437011719,
+        -2.2721266746520996,
+        -8.208020210266113
+      ]
+    },
+    {
+      "hex": "#cbbfb3",
+      "rgb": [
+        203,
+        191,
+        179
+      ],
+      "ratio": 0.012566666666666667,
+      "lab": [
+        77.73246765136719,
+        2.275696277618408,
+        7.7356181144714355
+      ]
+    },
+    {
+      "hex": "#fcd482",
+      "rgb": [
+        252,
+        212,
+        130
+      ],
+      "ratio": 0.006383333333333334,
+      "lab": [
+        86.33029174804688,
+        3.6971280574798584,
+        44.8016471862793
+      ]
+    }
+  ],
+  "colorRoles": {
+    "paper": "#fdf6ed",
+    "outline": "#2c1a0e",
+    "husbandFur": "#e7a86e",
+    "husbandMuzzle": "#c88955",
+    "wifeFur": "#fed4ac",
+    "wifeMuzzle": "#e3ae85",
+    "lens": "#f5dec4",
+    "ribbonPink": "#fccfc6",
+    "blush": "#fb8e7b",
+    "heartFill": "#fed4ca",
+    "heartLine": "#a3483c",
+    "shadow": "#eadac9",
+    "bagBlue": "#3f9bc3",
+    "hatYellow": "#fdd67b",
+    "mugWhite": "#f8ede1",
+    "laptopGray": "#ccc0b4",
+    "blanketBlue": "#b9cde2",
+    "labelBlue": "#e1e4e5",
+    "labelPink": "#fddfd8"
+  },
+  "outline": {
+    "color": "#2c1a0e",
+    "widthPx": {
+      "median": 6.0,
+      "p10": 4.0,
+      "p90": 9.99
+    },
+    "widthCV": 0.31,
+    "perAssetWidthPx": {
+      "husband_stand": 9.33,
+      "wife_stand": 8.66,
+      "husband_surprised": 6.26,
+      "wife_teasing": 6.0,
+      "husband_coffee": 6.0,
+      "wife_eating": 6.0,
+      "couple_sleeping": 5.33,
+      "couple_laptop": 4.67,
+      "couple_ramen": 4.67,
+      "husband_goingout": 4.67,
+      "wife_goingout": 4.67
+    },
+    "note": "메인 캐릭터는 약 8~9px(캐릭터 키의 약 2%), 작은 장면은 약 5~6px. 끝이 둥글고, 필압 변화는 작으며 굵은 사인펜/색연필 느낌. 외곽선이 완전히 닫히지 않는 곳(귀·털 삐침)이 있다."
+  },
+  "coloring": {
+    "texture": 0.742,
+    "saturation": {
+      "s_mean": 0.41073793172836304,
+      "s_p90": 0.529411792755127,
+      "v_mean": 0.935129702091217
+    },
+    "shading": "명암 없음(평면 채색). 주둥이만 한 단계 진한 색의 타원. 바닥에 옅은 회베이지 타원 그림자.",
+    "paperGapRatio": 0.0284,
+    "note": "채색 밀도는 고르고 입자는 아주 약함(저해상도 원본). 채도 낮은 따뜻한 파스텔."
+  },
+  "characters": {
+    "husband": {
+      "silhouetteAspect": 0.8813,
+      "heightPx": 1365,
+      "widthPx": 1203,
+      "headBodyRatio": 0.581,
+      "headToBody": "약 1.7등신",
+      "eyeSpacingRel": 0.2784,
+      "eyeYRel": 0.2143,
+      "eyeLenRel": 0.0931,
+      "eyeTiltDeg": -4.0,
+      "eyeHeightDiffRel": 0.0183,
+      "muzzleWidthRel": 0.3159,
+      "muzzleCenterRel": [
+        0.7581,
+        0.3927
+      ],
+      "noseMouthHeightRel": 0.1414,
+      "lineWidthPx": 28.0,
+      "lineWidthRel": 0.02051,
+      "lineWidthCV": 0.175,
+      "furColor": "#e7a86e",
+      "muzzleColor": "#c88955",
+      "outlineColor": "#2d1b10",
+      "texture": 0.291,
+      "saturation": {
+        "s_mean": 0.5139787793159485,
+        "s_p90": 0.5647059082984924,
+        "v_mean": 0.8930001854896545
+      },
+      "armThickRel": 0.01758,
+      "glasses": {
+        "lensAspect": [
+          1.72,
+          1.781
+        ],
+        "lensWidthRel": [
+          0.2045,
+          0.1687
+        ],
+        "lensYRel": 0.226,
+        "lensColor": "#f5dec4",
+        "shape": "둥근 모서리의 가로로 긴 사각 뿔테, 굵은 테(외곽선과 같은 색·굵기)"
+      }
+    },
+    "wife": {
+      "silhouetteAspect": 0.9506,
+      "heightPx": 1275,
+      "widthPx": 1212,
+      "headBodyRatio": 0.595,
+      "headToBody": "약 1.7등신",
+      "eyeSpacingRel": 0.3769,
+      "eyeYRel": 0.2337,
+      "eyeLenRel": 0.1312,
+      "eyeTiltDeg": -4.5,
+      "eyeHeightDiffRel": 0.0314,
+      "muzzleWidthRel": 0.33,
+      "muzzleCenterRel": [
+        0.7376,
+        0.3851
+      ],
+      "noseMouthHeightRel": 0.1192,
+      "lineWidthPx": 25.97,
+      "lineWidthRel": 0.02037,
+      "lineWidthCV": 0.129,
+      "furColor": "#fed4ac",
+      "muzzleColor": "#e3ae85",
+      "outlineColor": "#311e13",
+      "texture": 0.333,
+      "saturation": {
+        "s_mean": 0.3375209867954254,
+        "s_p90": 0.4117647111415863,
+        "v_mean": 0.9798110723495483
+      },
+      "armThickRel": 0.01961
+    }
+  },
+  "faces": {
+    "eyes": "짧은 가로 대시(ㅡ) 기본. 놀람=작은 점 눈, 장난=흰자 있는 타원 눈+옆으로 쏠린 눈동자.",
+    "noseMouth": "Y자 코 + 세로 인중선 + ㅅ자 입. 놀람=붉은 타원 입, 메롱=ω 입+분홍 혀.",
+    "asymmetry": {
+      "husband": 0.0183,
+      "wife": 0.0314
+    },
+    "note": "45도 오른쪽을 바라보는 구도라 두 눈 높이·길이가 다름(비대칭은 시점에서 온 것)."
+  },
+  "limbs": "팔은 몸 위의 짧은 곡선(U, つ, c) 또는 외곽선이 있는 짧은 뭉툭한 팔. 다리는 실루엣 아래 두 개의 둥근 돌기. 손가락 없음.",
+  "limitations": [
+    "마스터가 1536×1024 한 장이라 작은 장면의 해상도가 낮다(확대 시 다소 부드러움).",
+    "정면·측면·후면 시점은 마스터에 없다.",
+    "필압·색연필 방향 등은 한 장으로 추정한 값이며 사용자 그림이 더 등록되면 보정이 필요하다."
+  ]
+}

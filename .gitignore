@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/cache/
+data/exports/
+data/trash/
+*.tmp
+data/env_report.json
+dist/

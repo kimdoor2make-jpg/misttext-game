@@ -1,0 +1,725 @@
+{
+  "createdAt": "2026-12-14T22:50:06.237Z",
+  "cuts": [
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "entrance",
+      "caption": "오늘 남편이 퇴근하고 집에 왔는데",
+      "duration": 2.9,
+      "id": "ckpe90x5",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bguyym2xz",
+          "opacity": 0.92,
+          "seed": 94390,
+          "size": 120,
+          "type": "prop",
+          "x": 880,
+          "y": 390
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgia1irrv",
+          "opacity": 0.92,
+          "seed": 88464,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "def": "door",
+          "group": "gcrpbjj0",
+          "id": "gcrpbjj0_0_jn0uk",
+          "seed": 4299,
+          "size": 297.6,
+          "type": "prop",
+          "x": 270.3,
+          "y": 910.3
+        },
+        {
+          "anim": {
+            "motion": "walk"
+          },
+          "asset": "husband_goingout",
+          "group": "gcrpbjj0",
+          "h": 437.1,
+          "id": "gcrpbjj0_1_1ev1m",
+          "seed": 26946,
+          "type": "image",
+          "x": 614.4,
+          "y": 961.4499999999999
+        },
+        {
+          "asset": "fx_lines_f",
+          "group": "gcrpbjj0",
+          "h": 65.10000000000001,
+          "id": "gcrpbjj0_2_we19k",
+          "seed": 3906,
+          "type": "image",
+          "x": 800.4000000000001,
+          "y": 752.1999999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nsp731bn",
+          "narration": true,
+          "seed": 56395,
+          "shape": "box",
+          "text": "오늘 남편이 퇴근하고 집에 왔는데",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "sh50cl1k",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 63132,
+          "sfx": true,
+          "sfxKind": "thud",
+          "text": "철컥",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "entrance",
+      "caption": "아내가 하루 종일 기다렸다고 말했다.",
+      "duration": 3.6,
+      "id": "cuqynhdk",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgzzhw1hp",
+          "opacity": 0.92,
+          "seed": 50270,
+          "size": 120,
+          "type": "prop",
+          "x": 880,
+          "y": 390
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgncddcft",
+          "opacity": 0.92,
+          "seed": 33116,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "bgItem": true,
+          "def": "door",
+          "group": "bg",
+          "id": "bgli0r41t",
+          "opacity": 0.92,
+          "seed": 39268,
+          "size": 290,
+          "type": "prop",
+          "x": 150,
+          "y": 918
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gsqlk1bd",
+          "id": "gsqlk1bd_0_yfzz1",
+          "seed": 45290,
+          "size": 353.40000000000003,
+          "type": "sticker",
+          "x": 540,
+          "y": 1174.4199999999998
+        },
+        {
+          "char": "wife",
+          "expr": "neutral",
+          "group": "gsqlk1bd",
+          "h": 480.9960000000001,
+          "id": "gsqlk1bd_1_e3l63",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 77108,
+          "type": "char",
+          "x": 540,
+          "y": 939.502
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "ngmv5cd5",
+          "narration": true,
+          "seed": 99210,
+          "shape": "box",
+          "text": "아내가 하루 종일 기다렸다고 말했다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "fontSize": 50,
+          "h": 180,
+          "id": "bak4ufmw",
+          "seed": 56748,
+          "shape": "round",
+          "tail": {
+            "x": 46,
+            "y": 152
+          },
+          "text": "하루 종일 기다렸어",
+          "type": "bubble",
+          "w": 490,
+          "x": 500,
+          "y": 459.0039999999999
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "lie_sofa",
+            "quality": "approx"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "남편은 피곤해서 소파에 누웠고, 아내는 삐졌다.",
+      "duration": 3.1,
+      "id": "c5it5oa9",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bg7hi0agi",
+          "opacity": 0.92,
+          "seed": 63191,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgm0tvcnp",
+          "opacity": 0.92,
+          "seed": 79904,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgk8n7ns5",
+          "opacity": 0.92,
+          "seed": 19832,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "def": "sofa_back",
+          "group": "grdzveno",
+          "id": "grdzveno_0_y835l",
+          "seed": 83251,
+          "size": 585.9,
+          "type": "prop",
+          "x": 356.40000000000003,
+          "y": 1049.8
+        },
+        {
+          "char": "husband",
+          "expr": "tired",
+          "group": "grdzveno",
+          "h": 315.11654999999996,
+          "id": "grdzveno_1_fczda",
+          "intensity": 65,
+          "noFx": true,
+          "rot": -90,
+          "seed": 37283,
+          "type": "char",
+          "x": 356.40000000000003,
+          "y": 967.985575
+        },
+        {
+          "def": "sofa_front",
+          "group": "grdzveno",
+          "id": "grdzveno_2_kghk5",
+          "seed": 98712,
+          "size": 585.9,
+          "type": "prop",
+          "x": 356.40000000000003,
+          "y": 1049.8
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "flipX": true,
+          "group": "gakkajjg",
+          "id": "gakkajjg_0_pxd61",
+          "seed": 59018,
+          "size": 247.38,
+          "type": "sticker",
+          "x": 853.2,
+          "y": 1176.094
+        },
+        {
+          "char": "wife",
+          "expr": "sulky",
+          "flipX": true,
+          "group": "gakkajjg",
+          "h": 336.69720000000007,
+          "id": "gakkajjg_1_3xpn6",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 42589,
+          "type": "char",
+          "x": 853.2,
+          "y": 1011.6514
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 156,
+          "id": "noylftk8",
+          "narration": true,
+          "seed": 66270,
+          "shape": "box",
+          "text": "남편은 피곤해서 소파에 누웠고, 아내는 삐졌다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "stym7ww6",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 21715,
+          "sfx": true,
+          "sfxKind": "thud",
+          "text": "털썩",
+          "type": "text",
+          "x": 885.5999999999999,
+          "y": 622
+        },
+        {
+          "color": "#3f7fa3",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "suwsc9ng",
+          "outline": "#fffdf8",
+          "rot": 9,
+          "seed": 19620,
+          "sfx": true,
+          "sfxKind": "blip",
+          "text": "흥!",
+          "type": "text",
+          "x": 194.4,
+          "y": 622
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "snack",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "living",
+      "caption": "결국 둘은 같이 간식을 먹었다.",
+      "duration": 3.1,
+      "id": "cfqqwm3n",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "window",
+          "group": "bg",
+          "id": "bgajeqmqb",
+          "opacity": 0.92,
+          "seed": 85713,
+          "size": 250,
+          "type": "prop",
+          "x": 190,
+          "y": 400
+        },
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgh1im2ka",
+          "opacity": 0.92,
+          "seed": 42047,
+          "size": 130,
+          "type": "prop",
+          "x": 910,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgqwajh7s",
+          "opacity": 0.92,
+          "seed": 9409,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "anim": {
+            "in": "none",
+            "motion": "none"
+          },
+          "def": "shadow",
+          "group": "gy9fhahe",
+          "id": "gy9fhahe_0_h6xqq",
+          "seed": 4610,
+          "size": 303.92400000000004,
+          "type": "sticker",
+          "x": 313.2,
+          "y": 1175.2012
+        },
+        {
+          "arms": {
+            "R": {
+              "ang": -52,
+              "base": "R",
+              "hold": {
+                "def": "cookie",
+                "dx": 30,
+                "dy": -70,
+                "front": true,
+                "size": 230
+              },
+              "len": 270,
+              "t": "stub"
+            }
+          },
+          "char": "husband",
+          "expr": "neutral",
+          "group": "gy9fhahe",
+          "h": 442.44936000000007,
+          "id": "gy9fhahe_1_a82gy",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 61088,
+          "type": "char",
+          "x": 313.2,
+          "y": 958.77532
+        },
+        {
+          "asset": "wife_eating",
+          "flipX": true,
+          "group": "gu2de8mb",
+          "h": 335.91600000000005,
+          "id": "gu2de8mb_0_8arsq",
+          "seed": 98246,
+          "type": "image",
+          "x": 777.6,
+          "y": 855.2812
+        },
+        {
+          "asset": "fx_lines_c",
+          "flipX": true,
+          "group": "gu2de8mb",
+          "h": 63.98400000000001,
+          "id": "gu2de8mb_1_vjjl1",
+          "seed": 78187,
+          "type": "image",
+          "x": 569.652,
+          "y": 664.9288
+        },
+        {
+          "def": "table",
+          "flipX": true,
+          "group": "gu2de8mb",
+          "id": "gu2de8mb_2_n8m96",
+          "seed": 57385,
+          "size": 447.88800000000003,
+          "type": "prop",
+          "x": 777.6,
+          "y": 1085.6236000000001
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nzt3ykjh",
+          "narration": true,
+          "seed": 51654,
+          "shape": "box",
+          "text": "결국 둘은 같이 간식을 먹었다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "s12re3x3",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 54316,
+          "sfx": true,
+          "sfxKind": "blip",
+          "text": "냠냠",
+          "type": "text",
+          "x": 540,
+          "y": 436
+        }
+      ]
+    }
+  ],
+  "format": "1080x1350",
+  "id": "pj-mxnv8c2lt12",
+  "name": "퇴근 · 눕기 · 간식 먹기",
+  "reels": {
+    "audio": {
+      "autoSfx": true,
+      "bgm": {
+        "kind": "warm",
+        "volume": 0.55
+      },
+      "enabled": true
+    },
+    "fps": 24,
+    "hideNarration": true,
+    "intro": 1,
+    "outro": 0.8,
+    "showCaption": true,
+    "showTitle": true,
+    "title": "퇴근 · 눕기 · 간식 먹기",
+    "transition": "fade",
+    "zoom": 0.04
+  },
+  "story": {
+    "characters": [
+      "husband",
+      "wife"
+    ],
+    "disclaimer": "표정·행동·배경은 문장 속 단어에서 추정한 초안입니다. 직접 쓰지 않은 대사는 '추정'으로 표시되며 확정되지 않습니다.",
+    "mood": "조금 속상하지만 솔직한 일상",
+    "scenes": [
+      {
+        "background": "entrance",
+        "backgroundLabel": "현관",
+        "caption": "오늘 남편이 퇴근하고 집에 왔는데",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "come_home",
+            "poseInferred": false,
+            "poseLabel": "퇴근하기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 2.9,
+        "index": 1,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [
+          "철컥"
+        ],
+        "situation": "오늘 남편이 퇴근하고 집에 왔는데"
+      },
+      {
+        "background": "entrance",
+        "backgroundInferred": true,
+        "backgroundLabel": "현관",
+        "caption": "아내가 하루 종일 기다렸다고 말했다.",
+        "characters": [
+          {
+            "char": "wife",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [
+          {
+            "confirmed": true,
+            "source": "사용자 확정",
+            "speaker": "wife",
+            "text": "하루 종일 기다렸어"
+          }
+        ],
+        "duration": 3.6,
+        "index": 2,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [],
+        "situation": "아내가 하루 종일 기다렸다고 말했다."
+      },
+      {
+        "background": "living",
+        "backgroundLabel": "거실",
+        "caption": "남편은 피곤해서 소파에 누웠고, 아내는 삐졌다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "tired",
+            "exprInferred": true,
+            "exprLabel": "피곤함",
+            "pose": "lie",
+            "poseInferred": false,
+            "poseLabel": "눕기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "sulky",
+            "exprInferred": true,
+            "exprLabel": "삐짐",
+            "pose": "stand",
+            "poseInferred": false,
+            "poseLabel": "서 있기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 3,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [
+          "sofa"
+        ],
+        "sfx": [
+          "털썩",
+          "흥!"
+        ],
+        "situation": "남편은 피곤해서 소파에 누웠고, 아내는 삐졌다."
+      },
+      {
+        "background": "living",
+        "backgroundInferred": true,
+        "backgroundLabel": "거실",
+        "caption": "결국 둘은 같이 간식을 먹었다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "snack",
+            "poseInferred": false,
+            "poseLabel": "간식 먹기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "snack",
+            "poseInferred": false,
+            "poseLabel": "간식 먹기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 4,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [
+          "cookie"
+        ],
+        "sfx": [
+          "냠냠"
+        ],
+        "situation": "결국 둘은 같이 간식을 먹었다."
+      }
+    ],
+    "source": "오늘 남편이 퇴근하고 집에 왔는데 아내가 하루 종일 기다렸다고 말했다. 남편은 피곤해서 소파에 누웠고, 아내는 삐졌다. 결국 둘은 같이 간식을 먹었다.",
+    "title": "퇴근 · 눕기 · 간식 먹기",
+    "titleNote": "자동 제안 — 자유롭게 바꾸세요"
+  },
+  "updatedAt": "2026-12-14T22:53:41"
+}

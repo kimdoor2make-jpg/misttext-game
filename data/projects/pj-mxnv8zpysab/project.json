@@ -1,0 +1,502 @@
+{
+  "createdAt": "2026-12-14T22:50:36.886Z",
+  "cuts": [
+    {
+      "auto": {
+        "notes": [],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "dining",
+      "caption": "퇴근하고 둘이 같이 저녁으로 라면을 먹었다.",
+      "duration": 3.1,
+      "id": "cp3n4bmr",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bg7f60pdu",
+          "opacity": 0.92,
+          "seed": 8720,
+          "size": 130,
+          "type": "prop",
+          "x": 200,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "clock",
+          "group": "bg",
+          "id": "bgrvlsk1h",
+          "opacity": 0.92,
+          "seed": 11597,
+          "size": 110,
+          "type": "prop",
+          "x": 890,
+          "y": 370
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgkdscgup",
+          "opacity": 0.92,
+          "seed": 97661,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "asset": "couple_ramen",
+          "group": "ga5q0dvu",
+          "h": 353.40000000000003,
+          "id": "ga5q0dvu_0_svtcr",
+          "seed": 52544,
+          "type": "image",
+          "x": 540,
+          "y": 1003.3
+        },
+        {
+          "asset": "fx_lines_e",
+          "group": "ga5q0dvu",
+          "h": 46.5,
+          "id": "ga5q0dvu_1_if49c",
+          "seed": 34808,
+          "type": "image",
+          "x": 688.8,
+          "y": 770.8
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 156,
+          "id": "nhiiio69",
+          "narration": true,
+          "seed": 48812,
+          "shape": "box",
+          "text": "퇴근하고 둘이 같이 저녁으로 라면을 먹었다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "color": "#a3483c",
+          "font": "Gaegu Bold",
+          "fontSize": 78,
+          "id": "sv1mzofu",
+          "outline": "#fffdf8",
+          "rot": -10,
+          "seed": 66104,
+          "sfx": true,
+          "sfxKind": "blip",
+          "text": "냠냠",
+          "type": "text",
+          "x": 540,
+          "y": 436
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "eat",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "dining",
+      "caption": "아내가 \"맛있다!\"라고 했다.",
+      "duration": 3.1,
+      "id": "cnu61x01",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgzlq12oh",
+          "opacity": 0.92,
+          "seed": 74651,
+          "size": 130,
+          "type": "prop",
+          "x": 200,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "clock",
+          "group": "bg",
+          "id": "bg6vsg12y",
+          "opacity": 0.92,
+          "seed": 64178,
+          "size": 110,
+          "type": "prop",
+          "x": 890,
+          "y": 370
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgj1dhar2",
+          "opacity": 0.92,
+          "seed": 88242,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "arms": {
+            "R": {
+              "ang": -24,
+              "base": "R",
+              "hold": {
+                "def": "chopsticks",
+                "dx": 70,
+                "dy": 60,
+                "front": true,
+                "rot": 42,
+                "size": 300
+              },
+              "len": 250,
+              "t": "stub"
+            }
+          },
+          "char": "wife",
+          "expr": "satisfied",
+          "group": "gtlxmjsd",
+          "h": 480.9960000000001,
+          "id": "gtlxmjsd_0_qfdjj",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 35455,
+          "type": "char",
+          "x": 465.6,
+          "y": 939.502
+        },
+        {
+          "def": "table",
+          "group": "gtlxmjsd",
+          "id": "gtlxmjsd_1_4nhga",
+          "seed": 48067,
+          "size": 483.6,
+          "type": "prop",
+          "x": 642.3,
+          "y": 1101.8799999999999
+        },
+        {
+          "def": "rice",
+          "group": "gtlxmjsd",
+          "id": "gtlxmjsd_2_0iihk",
+          "seed": 19123,
+          "size": 139.5,
+          "type": "prop",
+          "x": 726,
+          "y": 982.8399999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "ncyk2vjn",
+          "narration": true,
+          "seed": 86482,
+          "shape": "box",
+          "text": "아내가 \"맛있다!\"라고 했다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        },
+        {
+          "fontSize": 50,
+          "h": 180,
+          "id": "bb51k2yz",
+          "seed": 39837,
+          "shape": "round",
+          "tail": {
+            "x": 46,
+            "y": 152
+          },
+          "text": "맛있다!",
+          "type": "bubble",
+          "w": 300,
+          "x": 425.6,
+          "y": 459.0039999999999
+        }
+      ]
+    },
+    {
+      "auto": {
+        "notes": [
+          {
+            "pose": "eat",
+            "quality": "auto"
+          }
+        ],
+        "skippedDialogue": []
+      },
+      "bg": null,
+      "bgPreset": "dining",
+      "caption": "남편은 배불러서 만족했다.",
+      "duration": 2.9,
+      "id": "ch20qkaa",
+      "objects": [
+        {
+          "bgItem": true,
+          "def": "frame",
+          "group": "bg",
+          "id": "bgiavx6z1",
+          "opacity": 0.92,
+          "seed": 26257,
+          "size": 130,
+          "type": "prop",
+          "x": 200,
+          "y": 380
+        },
+        {
+          "bgItem": true,
+          "def": "clock",
+          "group": "bg",
+          "id": "bgmp1muvo",
+          "opacity": 0.92,
+          "seed": 85587,
+          "size": 110,
+          "type": "prop",
+          "x": 890,
+          "y": 370
+        },
+        {
+          "bgItem": true,
+          "def": "floor",
+          "group": "bg",
+          "id": "bgra7c50f",
+          "opacity": 0.92,
+          "seed": 28830,
+          "size": 1015.1999999999999,
+          "type": "prop",
+          "x": 540,
+          "y": 1188
+        },
+        {
+          "arms": {
+            "R": {
+              "ang": -24,
+              "base": "R",
+              "hold": {
+                "def": "chopsticks",
+                "dx": 70,
+                "dy": 60,
+                "front": true,
+                "rot": 42,
+                "size": 300
+              },
+              "len": 250,
+              "t": "stub"
+            }
+          },
+          "char": "husband",
+          "expr": "satisfied",
+          "group": "gqtnnw9t",
+          "h": 514.4760000000001,
+          "id": "gqtnnw9t_0_ly91k",
+          "intensity": 65,
+          "rot": 0,
+          "seed": 83147,
+          "type": "char",
+          "x": 465.6,
+          "y": 922.762
+        },
+        {
+          "def": "table",
+          "group": "gqtnnw9t",
+          "id": "gqtnnw9t_1_36lgv",
+          "seed": 63220,
+          "size": 483.6,
+          "type": "prop",
+          "x": 642.3,
+          "y": 1101.8799999999999
+        },
+        {
+          "def": "rice",
+          "group": "gqtnnw9t",
+          "id": "gqtnnw9t_2_nnx9b",
+          "seed": 75192,
+          "size": 139.5,
+          "type": "prop",
+          "x": 726,
+          "y": 982.8399999999999
+        },
+        {
+          "anim": {
+            "at": 0.1,
+            "in": "fade"
+          },
+          "fontSize": 42,
+          "h": 104,
+          "id": "nglctfrz",
+          "narration": true,
+          "seed": 65337,
+          "shape": "box",
+          "text": "남편은 배불러서 만족했다.",
+          "type": "bubble",
+          "w": 928.8,
+          "x": 540,
+          "y": 170
+        }
+      ]
+    }
+  ],
+  "format": "1080x1350",
+  "id": "pj-mxnv8zpysab",
+  "name": "함께 밥 먹기",
+  "reels": {
+    "audio": {
+      "autoSfx": true,
+      "bgm": {
+        "kind": "warm",
+        "volume": 0.55
+      },
+      "enabled": true
+    },
+    "fps": 24,
+    "hideNarration": true,
+    "intro": 1,
+    "outro": 0.8,
+    "showCaption": true,
+    "showTitle": true,
+    "title": "함께 밥 먹기",
+    "transition": "fade",
+    "zoom": 0.04
+  },
+  "story": {
+    "characters": [
+      "husband",
+      "wife"
+    ],
+    "disclaimer": "표정·행동·배경은 문장 속 단어에서 추정한 초안입니다. 직접 쓰지 않은 대사는 '추정'으로 표시되며 확정되지 않습니다.",
+    "mood": "포근하고 다정한 일상",
+    "scenes": [
+      {
+        "background": "dining",
+        "backgroundLabel": "식탁",
+        "caption": "퇴근하고 둘이 같이 저녁으로 라면을 먹었다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "eat",
+            "poseInferred": false,
+            "poseLabel": "밥 먹기",
+            "view": "r45"
+          },
+          {
+            "char": "wife",
+            "expr": "neutral",
+            "exprInferred": false,
+            "exprLabel": "평상시",
+            "pose": "eat",
+            "poseInferred": false,
+            "poseLabel": "밥 먹기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 3.1,
+        "index": 1,
+        "interaction": "eat_together",
+        "interactionLabel": "함께 밥 먹기",
+        "lead": null,
+        "night": false,
+        "props": [
+          "bowl"
+        ],
+        "sfx": [
+          "냠냠"
+        ],
+        "situation": "퇴근하고 둘이 같이 저녁으로 라면을 먹었다."
+      },
+      {
+        "background": "dining",
+        "backgroundInferred": true,
+        "backgroundLabel": "식탁",
+        "caption": "아내가 \"맛있다!\"라고 했다.",
+        "characters": [
+          {
+            "char": "wife",
+            "expr": "satisfied",
+            "exprInferred": true,
+            "exprLabel": "만족",
+            "pose": "eat",
+            "poseInferred": true,
+            "poseLabel": "밥 먹기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [
+          {
+            "confirmed": true,
+            "source": "직접 인용",
+            "speaker": "wife",
+            "text": "맛있다!"
+          }
+        ],
+        "duration": 3.1,
+        "index": 2,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [],
+        "situation": "아내가 \"맛있다!\"라고 했다."
+      },
+      {
+        "background": "dining",
+        "backgroundInferred": true,
+        "backgroundLabel": "식탁",
+        "caption": "남편은 배불러서 만족했다.",
+        "characters": [
+          {
+            "char": "husband",
+            "expr": "satisfied",
+            "exprInferred": true,
+            "exprLabel": "만족",
+            "pose": "eat",
+            "poseInferred": true,
+            "poseLabel": "밥 먹기",
+            "view": "r45"
+          }
+        ],
+        "dialogue": [],
+        "duration": 2.9,
+        "index": 3,
+        "interaction": null,
+        "interactionLabel": null,
+        "lead": null,
+        "night": false,
+        "props": [],
+        "sfx": [],
+        "situation": "남편은 배불러서 만족했다."
+      }
+    ],
+    "source": "퇴근하고 둘이 같이 저녁으로 라면을 먹었다. 아내가 \"맛있다!\"라고 했다. 남편은 배불러서 만족했다.",
+    "title": "함께 밥 먹기",
+    "titleNote": "자동 제안 — 자유롭게 바꾸세요"
+  },
+  "updatedAt": "2026-12-14T22:57:05"
+}

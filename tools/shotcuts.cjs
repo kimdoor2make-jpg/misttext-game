@@ -1,0 +1,7 @@
+// 열려 있는(마지막) 프로젝트의 모든 컷을 실제 렌더러로 그려 한 장의 미리보기 PNG로 저장. 사용: node tools/shotcuts.cjs <out.png> [projectId]
+const { chromium } = require('playwright'); const fs = require('fs');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } }); const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  await p.goto((process.env.CT_BASE || 'http://127.0.0.1:8765') + '/#home'); await p.waitForFunction(() => document.title === 'READY', null, { timeout: 20000 });
+  const url = await p.evaluate(async (pid) => { const { editor, render } = window.CT; if (!pid) pid = (await (await fetch('/api/projects')).json()).projects[0].id; const pj = await editor.openProject(pid); await render.fontsReady(); const [W, H] = render.cutSize(pj); const n = pj.cuts.length; const k = 0.5; const c = document.createElement('canvas'); c.width = (W * k + 10) * n + 10; c.height = H * k + 20; const x = c.getContext('2d'); x.fillStyle = '#888'; x.fillRect(0, 0, c.width, c.height);
+    for (let i = 0; i < n; i++) x.drawImage(await render.cutToCanvas(pj, pj.cuts[i], { scale: k }), 10 + i * (W * k + 10), 10); return c.toDataURL('image/png'); }, process.argv[3] || null);
+  fs.writeFileSync(process.argv[2], Buffer.from(url.split(',')[1], 'base64')); console.log(errs.length ? errs.join('\n') : 'ok'); await b.close(); })();
